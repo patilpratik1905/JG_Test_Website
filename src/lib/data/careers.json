@@ -1,0 +1,254 @@
+[
+    {
+        "id": "JG-2026-001",
+        "title": "Senior Procurement Manager — Railways",
+        "company": "Jigisha Enterprises",
+        "companySlug": "jigisha-enterprises",
+        "department": "Procurement & Supply Chain",
+        "stream": "supply-chain-procurement",
+        "location": "Bhopal HQ",
+        "locationRegion": "Central",
+        "type": "Full-time",
+        "experience": "5-10 yrs",
+        "postedDate": "2026-04-01",
+        "description": "Lead procurement operations for Indian Railways and Metro Rail projects. Manage vendor relationships, negotiate contracts, and ensure RDSO-compliant supply chain execution.",
+        "requirements": [
+            "5+ years in industrial procurement, preferably railways or defence",
+            "Strong knowledge of GeM, IREPS, and government procurement processes",
+            "Experience managing vendor empanelment and quality audits",
+            "B.E./B.Tech in Mechanical or Electrical Engineering preferred"
+        ],
+        "active": true
+    },
+    {
+        "id": "JG-2026-002",
+        "title": "Full Stack Developer (Next.js / Node.js)",
+        "company": "Jigisha Infotech Pvt Ltd",
+        "companySlug": "jigisha-infotech",
+        "department": "Technology",
+        "stream": "technology-innovation",
+        "location": "Bhopal HQ",
+        "locationRegion": "Central",
+        "type": "Full-time",
+        "experience": "2-5 yrs",
+        "postedDate": "2026-04-02",
+        "description": "Build and maintain the Jigisha Group digital ecosystem — 28+ web properties, JiSHAbot AI platform, and industrial e-commerce portals.",
+        "requirements": [
+            "2+ years with Next.js (App Router) and Node.js",
+            "Strong TypeScript skills",
+            "Experience with REST APIs and JSON data layers",
+            "Familiarity with CSS modules and design systems"
+        ],
+        "active": true
+    },
+    {
+        "id": "JG-2026-003",
+        "title": "Vendor Onboarding Specialist",
+        "company": "Jigisha Enterprises",
+        "companySlug": "jigisha-enterprises",
+        "department": "Operations",
+        "stream": "operations-admin",
+        "location": "Ahmedabad RO",
+        "locationRegion": "West",
+        "type": "Full-time",
+        "experience": "0-2 yrs",
+        "postedDate": "2026-04-03",
+        "description": "Manage the end-to-end vendor registration and empanelment process on jigisha.store. Coordinate with vendors for documentation, quality audits, and onboarding.",
+        "requirements": [
+            "Graduate in any discipline",
+            "Strong communication and coordination skills",
+            "Familiarity with B2B procurement processes",
+            "Proficiency in MS Office and CRM tools"
+        ],
+        "active": true
+    },
+    {
+        "id": "JG-2026-004",
+        "title": "EPC Site Engineer — OHE (Railways)",
+        "company": "Jigisha Railtech Pvt Ltd",
+        "companySlug": "jigisha-railtech",
+        "department": "Engineering",
+        "stream": "railways-metro",
+        "location": "Pan-India (Project Sites)",
+        "locationRegion": "Pan-India",
+        "type": "Contract",
+        "experience": "2-5 yrs",
+        "postedDate": "2026-04-01",
+        "description": "Execute OHE SITC works at Indian Railways project sites. Coordinate with Railways officials, manage site teams, and ensure RDSO-compliant installation.",
+        "requirements": [
+            "B.E./B.Tech in Electrical Engineering",
+            "2+ years of OHE or railway electrical site experience",
+            "Knowledge of RDSO specifications and railway safety rules",
+            "Willingness to travel to project sites across India"
+        ],
+        "active": true
+    },
+    {
+        "id": "JG-2026-005",
+        "title": "Industrial Sales Manager — B2B",
+        "company": "Jigisha Enterprises",
+        "companySlug": "jigisha-enterprises",
+        "department": "Sales & Marketing",
+        "stream": "industrial-sales-marketing",
+        "location": "Delhi NCR",
+        "locationRegion": "North",
+        "type": "Full-time",
+        "experience": "5-10 yrs",
+        "postedDate": "2026-03-28",
+        "description": "Drive B2B industrial sales across North India. Target OEMs, EPCs, and PSUs for industrial supply, ICBMRO, and AMC contracts.",
+        "requirements": [
+            "5+ years in industrial B2B sales",
+            "Existing relationships with OEMs, EPCs, or PSUs preferred",
+            "Strong negotiation and presentation skills",
+            "B.E./B.Tech or MBA preferred"
+        ],
+        "active": true
+    },
+    {
+        "id": "JG-2026-006",
+        "title": "Railway Signaling Engineer (S&T)",
+        "company": "Jigisha Railtech Pvt Ltd",
+        "companySlug": "jigisha-railtech",
+        "department": "Engineering",
+        "stream": "railways-metro",
+        "location": "Bhopal HQ",
+        "locationRegion": "Central",
+        "type": "Full-time",
+        "experience": "5-10 yrs",
+        "postedDate": "2026-03-25",
+        "description": "Design and execute railway signaling and telecom (S&T) projects. Work on electronic interlocking, SCADA, and KAWACH system integration.",
+        "requirements": [
+            "B.E./B.Tech in Electronics or Electrical Engineering",
+            "5+ years in railway S&T or KAWACH projects",
+            "RDSO knowledge mandatory",
+            "Experience with relay-based and electronic interlocking preferred"
+        ],
+        "active": true
+    },
+    {
+        "id": "JG-2026-007",
+        "title": "Digital Marketing Executive",
+        "company": "Jigisha Infotech Pvt Ltd",
+        "companySlug": "jigisha-infotech",
+        "department": "Marketing",
+        "stream": "media-communications",
+        "location": "Bhopal HQ",
+        "locationRegion": "Central",
+        "type": "Full-time",
+        "experience": "0-2 yrs",
+        "postedDate": "2026-04-05",
+        "description": "Manage SEO, social media, and content marketing for Jigisha Group's 28+ digital properties. Drive organic traffic and B2B lead generation.",
+        "requirements": [
+            "Graduate in Marketing, Communications, or related field",
+            "Knowledge of SEO, Google Analytics, and social media platforms",
+            "Strong written communication in English and Hindi",
+            "Experience with industrial or B2B content preferred"
+        ],
+        "active": true
+    },
+    {
+        "id": "JG-2026-008",
+        "title": "Finance & Accounts Executive",
+        "company": "Jigisha Infin Pvt Ltd",
+        "companySlug": "jigisha-infin",
+        "department": "Finance & Legal",
+        "stream": "finance-legal",
+        "location": "Ahmedabad RO",
+        "locationRegion": "West",
+        "type": "Full-time",
+        "experience": "2-5 yrs",
+        "postedDate": "2026-04-04",
+        "description": "Handle accounts, GST compliance, trade finance documentation, and financial reporting for Jigisha Group entities.",
+        "requirements": [
+            "B.Com / M.Com / CA Inter",
+            "2+ years in accounts or finance",
+            "Strong knowledge of GST, TDS, and Indian accounting standards",
+            "Experience with Tally or SAP preferred"
+        ],
+        "active": true
+    },
+    {
+        "id": "JG-2026-009",
+        "title": "Agro Sales Executive — FPO Channel",
+        "company": "Jigisha Agro Industries Pvt Ltd",
+        "companySlug": "jigisha-agro-industries",
+        "department": "Sales",
+        "stream": "agro-pharma",
+        "location": "Bhopal HQ",
+        "locationRegion": "Central",
+        "type": "Full-time",
+        "experience": "0-2 yrs",
+        "postedDate": "2026-04-06",
+        "description": "Drive sales of agro inputs and machinery to Farmer Producer Organisations (FPOs) and cooperatives across Madhya Pradesh and Chhattisgarh.",
+        "requirements": [
+            "B.Sc Agriculture or related field",
+            "Knowledge of FPO ecosystem and agro inputs market",
+            "Willingness to travel to rural areas",
+            "Hindi fluency mandatory"
+        ],
+        "active": true
+    },
+    {
+        "id": "JG-2026-010",
+        "title": "GET — Graduate Engineer Trainee (Mechanical)",
+        "company": "Jigisha Industries Pvt Ltd",
+        "companySlug": "jigisha-industries",
+        "department": "Engineering",
+        "stream": "internships-trainees",
+        "location": "Bhopal HQ",
+        "locationRegion": "Central",
+        "type": "Full-time",
+        "experience": "Fresher",
+        "postedDate": "2026-04-07",
+        "description": "12-month Graduate Engineer Trainee program in precision manufacturing and industrial operations. Structured rotation across CNC, fabrication, quality, and supply chain.",
+        "requirements": [
+            "B.E./B.Tech in Mechanical Engineering (2025 or 2026 batch)",
+            "Minimum 60% aggregate",
+            "Strong fundamentals in manufacturing processes",
+            "Willingness to work in plant environment"
+        ],
+        "active": true
+    },
+    {
+        "id": "JG-2026-011",
+        "title": "Logistics Coordinator — Industrial Supply Chain",
+        "company": "Jigisha Logistics Pvt Ltd",
+        "companySlug": "jigisha-logistics",
+        "department": "Operations",
+        "stream": "supply-chain-procurement",
+        "location": "Mumbai",
+        "locationRegion": "West",
+        "type": "Full-time",
+        "experience": "2-5 yrs",
+        "postedDate": "2026-03-30",
+        "description": "Coordinate multimodal freight, warehousing, and last-mile delivery for industrial supply chain clients. Manage EXIM documentation for international shipments.",
+        "requirements": [
+            "Graduate in Logistics, Supply Chain, or related field",
+            "2+ years in freight forwarding or logistics coordination",
+            "Knowledge of EXIM documentation and customs procedures",
+            "Experience with WMS or TMS software preferred"
+        ],
+        "active": true
+    },
+    {
+        "id": "JG-2026-012",
+        "title": "Content Writer — Industrial & Technical",
+        "company": "Jigisha Media Vision Pvt Ltd",
+        "companySlug": "jigisha-media-vision",
+        "department": "Media & Communications",
+        "stream": "media-communications",
+        "location": "Remote",
+        "locationRegion": "Remote",
+        "type": "Full-time",
+        "experience": "0-2 yrs",
+        "postedDate": "2026-04-08",
+        "description": "Create technical and editorial content for In-News (innews.org), Jigisha Group blog, and industrial publications. Cover railways, defence, energy, and manufacturing sectors.",
+        "requirements": [
+            "Graduate in Journalism, English, or Engineering",
+            "Strong writing skills in English",
+            "Interest in industrial, infrastructure, or B2B sectors",
+            "SEO writing knowledge preferred"
+        ],
+        "active": true
+    }
+]

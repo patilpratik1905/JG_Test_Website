@@ -1,0 +1,536 @@
+[
+    {
+        "id": "ind_01",
+        "slug": "railways",
+        "name": "Indian Railways",
+        "icon": "🚂",
+        "categoryColor": "#1A3A6E",
+        "description": "Jigisha Group is a key partner to Indian Railways, supplying RDSO-approved critical components, signaling systems, OHE infrastructure, and rolling stock maintenance services across the national network.",
+        "key_offerings": [
+            "OHE (Overhead Equipment) Components & SITC",
+            "KAWACH Anti-Collision System Components",
+            "Loco, Coach & Wagon ICBMRO Services",
+            "Track Fasteners & Specialized Sleepers",
+            "Signaling & Telecom (S&T) Equipment",
+            "Station Electrification & Smart Energy",
+            "PMU Support & RDSO-Approved Supply"
+        ],
+        "stats": [
+            {
+                "num": "All",
+                "label": "Railway Zones Covered"
+            },
+            {
+                "num": "RDSO",
+                "label": "Compliant Supply"
+            },
+            {
+                "num": "GeM",
+                "label": "& IREPS Registered"
+            },
+            {
+                "num": "24×7",
+                "label": "Operations Support"
+            }
+        ],
+        "subsidiaries": [
+            "jigisha-railtech",
+            "jigisha-electricals-electronics",
+            "jigisha-engineering",
+            "jigisha-industrial-services"
+        ],
+        "relatedServices": [
+            "/services/railways",
+            "/services/icbmro",
+            "/services/amc",
+            "/services/sitc"
+        ],
+        "whyJigisha": "Jigisha Railtech is a dedicated railway technology subsidiary with RDSO-approved processes, GeM and IREPS registration, and a track record of delivering OHE, KAWACH, and ICBMRO projects across Indian Railways zones."
+    },
+    {
+        "id": "ind_02",
+        "slug": "metro-rail",
+        "name": "Metro Rail",
+        "icon": "🚇",
+        "categoryColor": "#1A3A6E",
+        "description": "End-to-end EPC and procurement solutions for India's rapidly expanding urban mass rapid transit systems — stations, depots, rolling stock, and automated systems.",
+        "key_offerings": [
+            "Station E&M Electrification",
+            "Rolling Stock ICBMRO",
+            "Automated Fare Collection (AFC) Systems",
+            "Traction Power Supply Components",
+            "CBTC & Smart Station Systems",
+            "Green Metro Solutions"
+        ],
+        "stats": [
+            {
+                "num": "12+",
+                "label": "Metro Cities Served"
+            },
+            {
+                "num": "EPC",
+                "label": "Turnkey Capability"
+            },
+            {
+                "num": "AMC",
+                "label": "Long-Term Contracts"
+            },
+            {
+                "num": "24×7",
+                "label": "Support"
+            }
+        ],
+        "subsidiaries": [
+            "jigisha-railtech",
+            "jigisha-electricals-electronics",
+            "jigisha-green",
+            "jigisha-industrial-services"
+        ],
+        "relatedServices": [
+            "/services/metro",
+            "/services/icbmro",
+            "/services/epc",
+            "/services/amc"
+        ],
+        "whyJigisha": "Our metro rail expertise spans rolling stock ICBMRO, station electrification, AFC systems, and green metro solutions — delivered by Jigisha Railtech and Jigisha Electricals with full EPC capability."
+    },
+    {
+        "id": "ind_03",
+        "slug": "aerospace-defence",
+        "name": "Aerospace & Defence",
+        "icon": "🛡️",
+        "categoryColor": "#3A4A2E",
+        "description": "Supporting national security through precision components, mil-spec electronic sub-assemblies, and strategic materials for Defence PSUs, DPSUs, and the armed forces.",
+        "key_offerings": [
+            "High-Tolerance CNC Machined Components",
+            "Mil-Spec Electronic Sub-Assemblies",
+            "Aerospace Alloys & Strategic Materials",
+            "Specialized Fasteners & Hardware",
+            "Make in India Defence Manufacturing"
+        ],
+        "stats": [
+            {
+                "num": "MIL",
+                "label": "Spec Compliance"
+            },
+            {
+                "num": "CNC",
+                "label": "Precision Manufacturing"
+            },
+            {
+                "num": "MSME",
+                "label": "Defence Registered"
+            },
+            {
+                "num": "MII",
+                "label": "Make in India"
+            }
+        ],
+        "subsidiaries": [
+            "jigisha-defense-technologies",
+            "jigisha-industries",
+            "jigisha-technologies"
+        ],
+        "relatedServices": [
+            "/services/industrial",
+            "/services/sitc"
+        ],
+        "whyJigisha": "Jigisha Defense Technologies specialises in precision machined components, electronic sub-assemblies, and strategic materials for India's defence ecosystem — fully aligned with Make in India and Atmanirbhar Bharat."
+    },
+    {
+        "id": "ind_04",
+        "slug": "energy",
+        "name": "Energy & Power",
+        "icon": "⚡",
+        "categoryColor": "#2E6B3E",
+        "description": "Enabling continuous power generation and distribution with robust supply chains for thermal, solar, hydro, and renewable energy plants across India.",
+        "key_offerings": [
+            "High-Tension Transmission Cables",
+            "Switchgear, Panels & Transformers",
+            "Turbine & Generator MRO",
+            "Solar Mounting Structures & Components",
+            "Industrial Lubricants & Coolants"
+        ],
+        "stats": [
+            {
+                "num": "HT/LT",
+                "label": "Cable Supply"
+            },
+            {
+                "num": "Solar",
+                "label": "SITC Capability"
+            },
+            {
+                "num": "MRO",
+                "label": "Turbine Support"
+            },
+            {
+                "num": "24×7",
+                "label": "Emergency Supply"
+            }
+        ],
+        "subsidiaries": [
+            "jigisha-electricals-electronics",
+            "jigisha-green",
+            "jigisha-engineering",
+            "jigisha-enterprises"
+        ],
+        "relatedServices": [
+            "/services/sitc",
+            "/services/amc",
+            "/services/epc"
+        ],
+        "whyJigisha": "From HT cables and switchgear to solar SITC and turbine MRO — Jigisha Electricals and Jigisha Green provide comprehensive supply and service solutions for India's energy sector."
+    },
+    {
+        "id": "ind_05",
+        "slug": "healthcare",
+        "name": "Healthcare & Pharma",
+        "icon": "🏥",
+        "categoryColor": "#8B2252",
+        "description": "Supplying APIs, excipients, medical devices, and hospital consumables to pharmaceutical manufacturers, hospitals, and healthcare institutions across India.",
+        "key_offerings": [
+            "Active Pharmaceutical Ingredients (APIs)",
+            "Excipients & Pharma Chemicals",
+            "Medical Devices & Disposables",
+            "Nutraceutical Raw Materials",
+            "Hospital Consumables & Surgical Supplies",
+            "Cold Chain Logistics"
+        ],
+        "stats": [
+            {
+                "num": "WHO",
+                "label": "GMP Compliant Chain"
+            },
+            {
+                "num": "Cold",
+                "label": "Chain Logistics"
+            },
+            {
+                "num": "API",
+                "label": "& Excipient Supply"
+            },
+            {
+                "num": "Pan",
+                "label": "India Delivery"
+            }
+        ],
+        "subsidiaries": [
+            "jigisha-pharma-healthcare",
+            "jigisha-logistics"
+        ],
+        "relatedServices": [
+            "/services/industrial"
+        ],
+        "whyJigisha": "Jigisha Pharma & Healthcare provides WHO-GMP compliant supply chains for APIs, medical devices, and hospital consumables — backed by Jigisha Logistics' cold chain infrastructure."
+    },
+    {
+        "id": "ind_06",
+        "slug": "agriculture",
+        "name": "Agriculture",
+        "icon": "🌾",
+        "categoryColor": "#6B5A1A",
+        "description": "Serving FPOs, farmer cooperatives, and agro-industrial buyers with inputs, machinery, irrigation solutions, and AMC services for the agricultural sector.",
+        "key_offerings": [
+            "Seeds, Fertilisers & Crop Protection",
+            "Drip & Sprinkler Irrigation Systems",
+            "Agro Machinery Supply & AMC",
+            "FPO & Cooperative Procurement Support",
+            "Cold Chain for Agricultural Produce",
+            "Solar Pumps (MNRE Approved)"
+        ],
+        "stats": [
+            {
+                "num": "FPO",
+                "label": "Channel Partner"
+            },
+            {
+                "num": "MNRE",
+                "label": "Approved Solar Pumps"
+            },
+            {
+                "num": "AMC",
+                "label": "Agro Machinery"
+            },
+            {
+                "num": "MP",
+                "label": "& Pan-India Reach"
+            }
+        ],
+        "subsidiaries": [
+            "jigisha-agro-industries",
+            "jigisha-green",
+            "jigisha-logistics"
+        ],
+        "relatedServices": [
+            "/services/amc"
+        ],
+        "whyJigisha": "Jigisha Agro Industries serves FPOs and cooperatives with agro inputs, irrigation systems, and machinery AMC — supported by MNRE-approved solar pumps from Jigisha Green."
+    },
+    {
+        "id": "ind_07",
+        "slug": "construction",
+        "name": "Construction & EPC",
+        "icon": "🏗️",
+        "categoryColor": "#4A3020",
+        "description": "Supporting the construction of railway stations, metro depots, industrial plants, bridges, and commercial real estate with materials, EPC services, and project management.",
+        "key_offerings": [
+            "EPC Project Management",
+            "Construction Chemicals & Materials",
+            "Pipes, Valves & Fittings (PVF)",
+            "Scaffolding & Formwork",
+            "Green Building Solutions",
+            "Environmental Compliance (EHS)"
+        ],
+        "stats": [
+            {
+                "num": "EPC",
+                "label": "Turnkey Projects"
+            },
+            {
+                "num": "ISO",
+                "label": "9001:2015 Certified"
+            },
+            {
+                "num": "EHS",
+                "label": "Compliance"
+            },
+            {
+                "num": "Pan",
+                "label": "India Execution"
+            }
+        ],
+        "subsidiaries": [
+            "jigisha-engineering",
+            "jigisha-industrial-services",
+            "jigisha-envirocare",
+            "jigisha-electricals-electronics"
+        ],
+        "relatedServices": [
+            "/services/epc",
+            "/services/sitc",
+            "/services/commercial"
+        ],
+        "whyJigisha": "Jigisha Engineering executes full EPC contracts for railway stations, metro depots, and industrial plants — with Jigisha Envirocare ensuring environmental compliance and Jigisha Industrial Services managing facility operations post-handover."
+    },
+    {
+        "id": "ind_08",
+        "slug": "manufacturing",
+        "name": "Manufacturing",
+        "icon": "🏭",
+        "categoryColor": "#2A3A7A",
+        "description": "The backbone of India's industrial capability. We supply raw materials, precision components, tooling, and MRO services for OEMs, MSMEs, and large-scale manufacturers.",
+        "key_offerings": [
+            "CNC Machined & Fabricated Components",
+            "Industrial Bearings, Drives & Seals",
+            "Material Handling Equipment",
+            "Welding Consumables & Tooling",
+            "Industrial Safety Equipment (PPE)",
+            "Automation & IoT Solutions"
+        ],
+        "stats": [
+            {
+                "num": "3M+",
+                "label": "Products Available"
+            },
+            {
+                "num": "CNC",
+                "label": "Precision Parts"
+            },
+            {
+                "num": "MRO",
+                "label": "Full Coverage"
+            },
+            {
+                "num": "JIT",
+                "label": "Delivery Capability"
+            }
+        ],
+        "subsidiaries": [
+            "jigisha-industries",
+            "jigisha-enterprises",
+            "jigisha-electricals-electronics",
+            "jigisha-technologies"
+        ],
+        "relatedServices": [
+            "/services/industrial",
+            "/services/icbmro",
+            "/services/amc"
+        ],
+        "whyJigisha": "Jigisha Industries provides CNC machining and fabrication capability, while Jigisha Enterprises' 3M+ product catalogue covers every MRO and consumable need for manufacturing operations."
+    },
+    {
+        "id": "ind_09",
+        "slug": "logistics",
+        "name": "Logistics",
+        "icon": "🚚",
+        "categoryColor": "#3A3A6A",
+        "description": "Multimodal freight, industrial warehousing, cold chain, and last-mile delivery solutions for industrial, pharmaceutical, and agricultural supply chains.",
+        "key_offerings": [
+            "Multimodal Freight Management",
+            "Industrial Warehousing (200+ facilities)",
+            "Cold Chain Logistics",
+            "EXIM Documentation & Customs",
+            "Last-Mile Industrial Delivery",
+            "Supply Chain Optimisation"
+        ],
+        "stats": [
+            {
+                "num": "200+",
+                "label": "Warehouses"
+            },
+            {
+                "num": "5",
+                "label": "Regional Hubs"
+            },
+            {
+                "num": "Cold",
+                "label": "Chain Certified"
+            },
+            {
+                "num": "EXIM",
+                "label": "Documentation"
+            }
+        ],
+        "subsidiaries": [
+            "jigisha-logistics",
+            "jigisha-enterprises",
+            "jigisha-international"
+        ],
+        "relatedServices": [
+            "/services/industrial"
+        ],
+        "whyJigisha": "Jigisha Logistics operates 200+ specialised warehouses across 5 regional hubs, providing multimodal freight, cold chain, and last-mile delivery for industrial, pharma, and agro supply chains."
+    },
+    {
+        "id": "ind_10",
+        "slug": "infotech",
+        "name": "Infotech & Automation",
+        "icon": "💻",
+        "categoryColor": "#2A3A7A",
+        "description": "Driving Industry 4.0 adoption with IoT solutions, industrial automation, AI-powered platforms, and digital infrastructure for industrial enterprises.",
+        "key_offerings": [
+            "Industrial IoT & SCADA Systems",
+            "PLC & Automation Components",
+            "JiSHAbot AI Platform",
+            "Enterprise Software & ERP",
+            "Cybersecurity & Compliance",
+            "Digital Marketing & SEO"
+        ],
+        "stats": [
+            {
+                "num": "28+",
+                "label": "Digital Properties"
+            },
+            {
+                "num": "AI",
+                "label": "JiSHAbot Platform"
+            },
+            {
+                "num": "IoT",
+                "label": "Industrial Solutions"
+            },
+            {
+                "num": "30",
+                "label": "Language Support"
+            }
+        ],
+        "subsidiaries": [
+            "jigisha-infotech",
+            "jigisha-technologies",
+            "jigisha-media-vision"
+        ],
+        "relatedServices": [
+            "/services/industrial"
+        ],
+        "whyJigisha": "Jigisha Infotech is the digital engine of the Industrial Universe — building JiSHAbot, managing 28+ digital properties, and delivering IoT, automation, and enterprise software solutions."
+    },
+    {
+        "id": "ind_11",
+        "slug": "green-energy",
+        "name": "Green Energy",
+        "icon": "☀️",
+        "categoryColor": "#2E6B3E",
+        "description": "Accelerating India's clean energy transition with solar solutions, Bio-CNG systems, energy monitoring, and ESG consulting for industrial and institutional clients.",
+        "key_offerings": [
+            "Solar Panel Supply & SITC",
+            "Bio-CNG Plant Equipment",
+            "Energy Monitoring & Management",
+            "Solar-Powered Railway Stations",
+            "ESG Consulting & Carbon Reporting",
+            "MNRE-Approved Solar Pumps"
+        ],
+        "stats": [
+            {
+                "num": "MNRE",
+                "label": "Registered"
+            },
+            {
+                "num": "Solar",
+                "label": "SITC Capability"
+            },
+            {
+                "num": "Bio",
+                "label": "CNG Solutions"
+            },
+            {
+                "num": "ESG",
+                "label": "Consulting"
+            }
+        ],
+        "subsidiaries": [
+            "jigisha-green",
+            "jigisha-envirocare",
+            "jigisha-electricals-electronics"
+        ],
+        "relatedServices": [
+            "/services/sitc",
+            "/services/epc"
+        ],
+        "whyJigisha": "Jigisha Green is MNRE-registered and provides end-to-end solar SITC, Bio-CNG plant commissioning, and ESG consulting — supported by Jigisha Envirocare for environmental compliance."
+    },
+    {
+        "id": "ind_12",
+        "slug": "others",
+        "name": "Other Sectors",
+        "icon": "🔗",
+        "categoryColor": "#3A3A6A",
+        "description": "Jigisha Group's reach extends to emerging and unlisted verticals including finance, media, retail, and international trade — supporting diverse industrial and institutional needs.",
+        "key_offerings": [
+            "Trade Finance & Working Capital",
+            "Industrial Media & Publications",
+            "B2C & B2B E-Commerce",
+            "International Trade (Import/Export)",
+            "Vendor Development & Empanelment",
+            "Risk Advisory Services"
+        ],
+        "stats": [
+            {
+                "num": "19",
+                "label": "Group Companies"
+            },
+            {
+                "num": "15+",
+                "label": "Target Countries"
+            },
+            {
+                "num": "B2B",
+                "label": "& B2C Platforms"
+            },
+            {
+                "num": "360°",
+                "label": "Industrial Coverage"
+            }
+        ],
+        "subsidiaries": [
+            "jigisha-infin",
+            "jigisha-media-vision",
+            "jigisha-retails",
+            "jigisha-international"
+        ],
+        "relatedServices": [
+            "/services/industrial"
+        ],
+        "whyJigisha": "Jigisha Group's diversified portfolio covers finance, media, retail, and international trade — ensuring that no industrial need goes unmet across any sector."
+    }
+]

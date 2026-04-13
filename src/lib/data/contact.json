@@ -1,0 +1,100 @@
+{
+    "groupHQ": {
+        "name": "Group HQ — Bhopal",
+        "address": "F 904, 10th Floor, Rachna Tower, Rachna Nagar, Bhopal, Madhya Pradesh — 462023",
+        "phone": [
+            "+91 755 299 4135",
+            "+91 755 299 4094"
+        ],
+        "email": "info@jigisha.co.in",
+        "mapQuery": "Rachna Tower Rachna Nagar Bhopal"
+    },
+    "registeredOffice": {
+        "name": "Registered Office — Ahmedabad",
+        "address": "923, 9th Floor, I Square Corporate Park, Science City Road, Sola, Ahmedabad, Gujarat — 380060",
+        "phone": [],
+        "email": "info@jigisha.in",
+        "mapQuery": "I Square Corporate Park Science City Road Ahmedabad"
+    },
+    "worksPlant": {
+        "name": "Works / Plant — Bhanpur",
+        "address": "Plot No. 2 & 3, Radhe Dham, Gram Khejda Baramad, Bhanpur, Bhopal, MP — 462023",
+        "phone": [],
+        "email": "info@jigisha.in",
+        "mapQuery": "Bhanpur Bhopal Madhya Pradesh"
+    },
+    "primary": {
+        "phone": "+91 8989167888",
+        "whatsapp": "+91 8989167888",
+        "email": "info@jigisha.in",
+        "email2": "info@jigisha.co.in",
+        "hours": "24 Hours — 7 Days a Week (including Sundays and Public Holidays)"
+    },
+    "services": {
+        "phone1": "+91 9540308335",
+        "phone2": "+91 7554947138"
+    },
+    "hr": {
+        "email": "hr@jigisha.in",
+        "phone": "+91 8989167888",
+        "campusHiring": "+91 9893506957"
+    },
+    "social": {
+        "linkedin": "https://www.linkedin.com/in/jigisha-enterprices-81446b395",
+        "facebook": "https://www.facebook.com/JigishaGroupOfCompanies",
+        "instagram": "https://www.instagram.com/jigisha_industrial_universe",
+        "twitter": "https://www.twitter.com/JigishaGroup"
+    },
+    "regionalHubs": [
+        {
+            "region": "West",
+            "cities": [
+                "Mumbai",
+                "Pune",
+                "Surat",
+                "Vadodara",
+                "Nashik"
+            ]
+        },
+        {
+            "region": "Central",
+            "cities": [
+                "Bhopal",
+                "Indore",
+                "Jabalpur",
+                "Raipur",
+                "Nagpur"
+            ]
+        },
+        {
+            "region": "North",
+            "cities": [
+                "Delhi NCR",
+                "Lucknow",
+                "Jaipur",
+                "Chandigarh",
+                "Agra"
+            ]
+        },
+        {
+            "region": "South",
+            "cities": [
+                "Chennai",
+                "Hyderabad",
+                "Bengaluru",
+                "Kochi",
+                "Visakhapatnam"
+            ]
+        },
+        {
+            "region": "East",
+            "cities": [
+                "Kolkata",
+                "Patna",
+                "Bhubaneswar",
+                "Ranchi",
+                "Guwahati"
+            ]
+        }
+    ]
+}

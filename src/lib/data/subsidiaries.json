@@ -1,0 +1,777 @@
+[
+    {
+        "id": "01",
+        "number": "01",
+        "name": "Jigisha Enterprises",
+        "slug": "jigisha-enterprises",
+        "sector": "Industrial Supply / Holding",
+        "categoryColor": "#1A3A6E",
+        "tagline": "India's Largest Industrial Supermarket — Holding Company",
+        "description": "The apex holding entity and primary operating company of the Jigisha Group. Manages 19 subsidiaries, 3M+ products, 7,500+ approved vendor network, and pan-India operations.",
+        "scopeOfWork": [
+            "Industrial Supply Chain Management (3 million+ products)",
+            "Vendor Development & Empanelment (7,500+ approved vendors)",
+            "B2B Procurement & Fulfilment for Railways, Metro, Defence, Industrial",
+            "Government e-Marketplace (GeM) registered supplier",
+            "IREPS registered for railway procurement",
+            "24×7 industrial operations support",
+            "Jigisha Industrial Supermarket operations",
+            "Strategic holding and governance for all 19 subsidiaries"
+        ],
+        "keyProducts": [
+            "Railway Components & Spares",
+            "Electrical & Electronic Items",
+            "Mechanical & Industrial Supplies",
+            "Agro Inputs & Machinery",
+            "Pharma & Healthcare Supplies"
+        ],
+        "websites": [
+            {
+                "url": "www.jigisha.in",
+                "status": "LIVE"
+            },
+            {
+                "url": "www.jigisha.co.in",
+                "status": "LIVE"
+            },
+            {
+                "url": "www.jigisha.store",
+                "status": "LIVE"
+            },
+            {
+                "url": "www.jigisha.online",
+                "status": "LIVE"
+            }
+        ],
+        "email": "info@jigisha.in",
+        "relatedIndustries": [
+            "railways",
+            "metro-rail",
+            "aerospace-defence",
+            "manufacturing",
+            "agriculture",
+            "healthcare"
+        ],
+        "certifications": [
+            "GeM Registered",
+            "IREPS Registered",
+            "RDSO Compliant",
+            "ISO 9001"
+        ]
+    },
+    {
+        "id": "02",
+        "number": "02",
+        "name": "Jigisha Railtech Pvt Ltd",
+        "slug": "jigisha-railtech",
+        "sector": "Railways / Metro",
+        "categoryColor": "#1A3A6E",
+        "tagline": "Complete Railway Technology Partner",
+        "description": "Jigisha Group's flagship railway technology subsidiary. Specialises in complete railway infrastructure solutions including SITC, ICBMRO, OHE, S&T, KAWACH, and rolling stock services.",
+        "scopeOfWork": [
+            "Rolling Stock ICBMRO (Coaches, Wagons, Locomotive, Bogies, Couplers)",
+            "SITC for OHE (Overhead Equipment) Systems",
+            "Railway Signaling & Telecom (S&T) Solutions",
+            "KAWACH and Gati Shakti Smart Railway Systems",
+            "Track Machines, Tower Wagons & SPART",
+            "Station Electrification & Smart Energy",
+            "Production & Maintenance Unit (PMU) Support",
+            "RDSO-approved product supply"
+        ],
+        "keyProducts": [
+            "OHE Components & Fittings",
+            "Signaling Equipment",
+            "KAWACH System Components",
+            "Rolling Stock Spare Parts",
+            "Track Maintenance Equipment"
+        ],
+        "websites": [
+            {
+                "url": "www.jigisharailtech.com",
+                "status": "LIVE"
+            },
+            {
+                "url": "www.jigisharailtech.in",
+                "status": "ACTIVE"
+            },
+            {
+                "url": "www.jigisharailtech.online",
+                "status": "ACTIVE"
+            }
+        ],
+        "email": "info@jigisharailtech.com",
+        "relatedIndustries": [
+            "railways",
+            "metro-rail"
+        ],
+        "certifications": [
+            "RDSO Compliant",
+            "GeM Registered",
+            "IREPS Registered"
+        ]
+    },
+    {
+        "id": "03",
+        "number": "03",
+        "name": "Jigisha International Pvt Ltd",
+        "slug": "jigisha-international",
+        "sector": "International Trade",
+        "categoryColor": "#2A3A7A",
+        "tagline": "Connecting Indian Industry to the World",
+        "description": "The international trade and global business arm of Jigisha Group. Handles import, export, joint ventures, contract manufacturing, and overseas logistics for 15+ target countries.",
+        "scopeOfWork": [
+            "Import of industrial goods, machinery, and raw materials",
+            "Export of Indian-manufactured industrial products",
+            "ICBMRO services for international clients",
+            "Global e-commerce procurement platform",
+            "Overseas freight management and EXIM documentation",
+            "Contract manufacturing for international OEMs",
+            "Joint venture facilitation and collaboration",
+            "Business process outsourcing"
+        ],
+        "keyProducts": [
+            "Imported Industrial Machinery",
+            "Exported Railway Components",
+            "International-spec Electrical Products",
+            "OEM Manufactured Parts"
+        ],
+        "websites": [
+            {
+                "url": "www.jigisha.global",
+                "status": "ACTIVE"
+            }
+        ],
+        "email": "info@jigisha.global",
+        "relatedIndustries": [
+            "manufacturing",
+            "logistics",
+            "railways"
+        ],
+        "certifications": [
+            "EXIM Certified",
+            "MSME Registered"
+        ],
+        "targetMarkets": [
+            "USA",
+            "UK",
+            "UAE",
+            "Germany",
+            "Japan",
+            "South Korea",
+            "Australia",
+            "France",
+            "Italy",
+            "Spain",
+            "Switzerland",
+            "Taiwan",
+            "Indonesia",
+            "Canada",
+            "Russia"
+        ]
+    },
+    {
+        "id": "04",
+        "number": "04",
+        "name": "Jigisha Defense Technologies Pvt Ltd",
+        "slug": "jigisha-defense-technologies",
+        "sector": "Defence / Aerospace",
+        "categoryColor": "#3A4A2E",
+        "tagline": "Make in India Defence Solutions",
+        "description": "Jigisha Group's defence and aerospace subsidiary. Focused on precision components, electronic sub-assemblies, and strategic materials for India's defence and aerospace ecosystem.",
+        "scopeOfWork": [
+            "Precision machined components for defence applications",
+            "Electronic sub-assemblies and integrated systems",
+            "Strategic materials supply for defence sector",
+            "Maintenance and repair of defence equipment",
+            "Make in India defence manufacturing",
+            "Aerospace component manufacturing"
+        ],
+        "keyProducts": [
+            "Precision Machined Components",
+            "Electronic Sub-Assemblies",
+            "Strategic Materials",
+            "Defence Electronic Systems"
+        ],
+        "websites": [],
+        "email": "info@jigisha.in",
+        "relatedIndustries": [
+            "aerospace-defence",
+            "manufacturing"
+        ],
+        "certifications": [
+            "Defence MSME Registered"
+        ]
+    },
+    {
+        "id": "05",
+        "number": "05",
+        "name": "Jigisha Pharma & Healthcare Pvt Ltd",
+        "slug": "jigisha-pharma-healthcare",
+        "sector": "Pharma / Healthcare",
+        "categoryColor": "#8B2252",
+        "tagline": "Healthcare Supply Solutions",
+        "description": "Healthcare and pharmaceutical supply subsidiary of Jigisha Group. Specialises in APIs, excipients, medical devices, nutraceuticals, and hospital consumables.",
+        "scopeOfWork": [
+            "API (Active Pharmaceutical Ingredient) supply",
+            "Excipients for pharmaceutical manufacturing",
+            "Medical devices and disposables",
+            "Nutraceutical raw materials",
+            "Hospital consumables and surgical supplies",
+            "Healthcare logistics and cold chain"
+        ],
+        "keyProducts": [
+            "APIs & Excipients",
+            "Medical Devices",
+            "Nutraceuticals",
+            "Hospital Consumables"
+        ],
+        "websites": [],
+        "email": "info@jigisha.in",
+        "relatedIndustries": [
+            "healthcare"
+        ],
+        "certifications": [
+            "WHO-GMP compliant supply chain"
+        ]
+    },
+    {
+        "id": "06",
+        "number": "06",
+        "name": "Jigisha Retails Pvt Ltd",
+        "slug": "jigisha-retails",
+        "sector": "B2C / B2B E-Commerce",
+        "categoryColor": "#2A3A7A",
+        "tagline": "India's Industrial Retail Platform",
+        "description": "The B2C and B2B e-commerce retail arm of Jigisha Group. Operates online retail portals for individual buyers and SMEs seeking industrial products.",
+        "scopeOfWork": [
+            "B2C industrial product retail",
+            "B2B SME procurement platform",
+            "Online marketplace for industrial goods",
+            "Last-mile delivery for individual buyers",
+            "e-Commerce integration with Jigisha catalogue"
+        ],
+        "keyProducts": [
+            "Retail Industrial Products",
+            "Consumer-grade Tools & Equipment",
+            "Home & Commercial Electrical"
+        ],
+        "websites": [
+            {
+                "url": "www.jigisharetail.com",
+                "status": "LIVE"
+            },
+            {
+                "url": "www.jigisharetail.in",
+                "status": "ACTIVE"
+            },
+            {
+                "url": "www.jigisha.shop",
+                "status": "ACTIVE"
+            },
+            {
+                "url": "www.jigisha.world",
+                "status": "ACTIVE"
+            }
+        ],
+        "email": "info@jigisha.in",
+        "relatedIndustries": [
+            "manufacturing"
+        ],
+        "certifications": []
+    },
+    {
+        "id": "07",
+        "number": "07",
+        "name": "Jigisha Industries Pvt Ltd",
+        "slug": "jigisha-industries",
+        "sector": "Industrial Manufacturing",
+        "categoryColor": "#4A3020",
+        "tagline": "Precision Industrial Manufacturing",
+        "description": "Jigisha Group's industrial manufacturing subsidiary. Specialises in CNC machining, fabrication, MRO, and precision component manufacturing for industrial clients.",
+        "scopeOfWork": [
+            "CNC machining and precision manufacturing",
+            "Sheet metal fabrication and welding",
+            "MRO (Maintenance, Repair & Operations) manufacturing",
+            "Industrial component supply",
+            "Quality-controlled production for railways and defence",
+            "MSME manufacturing partnerships"
+        ],
+        "keyProducts": [
+            "CNC Machined Components",
+            "Fabricated Metal Parts",
+            "Industrial Assemblies",
+            "Railway Precision Parts"
+        ],
+        "websites": [],
+        "email": "info@jigisha.in",
+        "relatedIndustries": [
+            "manufacturing",
+            "railways",
+            "construction"
+        ],
+        "certifications": [
+            "ISO 9001:2015"
+        ]
+    },
+    {
+        "id": "08",
+        "number": "08",
+        "name": "Jigisha Infotech Pvt Ltd",
+        "slug": "jigisha-infotech",
+        "sector": "IT / Digital / AI",
+        "categoryColor": "#2A3A7A",
+        "tagline": "Digital Engine of the Industrial Universe",
+        "description": "The technology and digital innovation arm of Jigisha Group. Develops JiSHAbot, manages all digital infrastructure, IoT solutions, and IT services across all 28+ Jigisha domains.",
+        "scopeOfWork": [
+            "JiSHAbot AI assistant development and deployment",
+            "Digital infrastructure management for 28+ domains",
+            "IoT solutions for industrial monitoring",
+            "IT consulting and enterprise software",
+            "Digital marketing and SEO",
+            "Cybersecurity and compliance",
+            "Custom software development",
+            "LMS development for Jigisha Academy"
+        ],
+        "keyProducts": [
+            "JiSHAbot AI Platform",
+            "Industrial IoT Solutions",
+            "Enterprise Software",
+            "Digital Marketing Services"
+        ],
+        "websites": [
+            {
+                "url": "www.jigishainfotech.com",
+                "status": "ACTIVE"
+            }
+        ],
+        "email": "info@jigishainfotech.com",
+        "relatedIndustries": [
+            "infotech",
+            "manufacturing"
+        ],
+        "certifications": []
+    },
+    {
+        "id": "09",
+        "number": "09",
+        "name": "Jigisha Agro Industries Pvt Ltd",
+        "slug": "jigisha-agro-industries",
+        "sector": "Agriculture / Agro-Industrial",
+        "categoryColor": "#6B5A1A",
+        "tagline": "From Farm to Industry",
+        "description": "Jigisha Group's agriculture and agro-industrial subsidiary. Serves FPOs, farmer cooperatives, and agro-industrial buyers with inputs, machinery, AMC services, and irrigation solutions.",
+        "scopeOfWork": [
+            "Agro inputs supply (seeds, fertilisers, crop protection)",
+            "Agro machinery supply and AMC",
+            "Irrigation equipment and drip systems",
+            "FPO and cooperative procurement support",
+            "Cold chain logistics for agricultural produce",
+            "Agro-industrial processing equipment"
+        ],
+        "keyProducts": [
+            "Seeds & Fertilisers",
+            "Crop Protection Products",
+            "Irrigation Equipment",
+            "Agro Machinery"
+        ],
+        "websites": [
+            {
+                "url": "www.jigishaagro.com",
+                "status": "ACTIVE"
+            }
+        ],
+        "email": "info@jigishaagro.com",
+        "relatedIndustries": [
+            "agriculture"
+        ],
+        "certifications": []
+    },
+    {
+        "id": "10",
+        "number": "10",
+        "name": "Jigisha Electricals & Electronics Pvt Ltd",
+        "slug": "jigisha-electricals-electronics",
+        "sector": "Electrical / Electronics",
+        "categoryColor": "#2A3A7A",
+        "tagline": "Power. Control. Connect.",
+        "description": "Electrical and electronics supply and service subsidiary of Jigisha Group. Specialises in panels, switchgear, cables, LED lighting, VFDs, sensors, and electronic components for industrial and railway applications.",
+        "scopeOfWork": [
+            "Electrical panels and switchgear supply",
+            "Cables & wires for industrial and railway",
+            "LED lighting solutions for stations and factories",
+            "VFDs, smart sensors, and automation equipment",
+            "Electronic components for OEM and railway",
+            "Electrical installation and commissioning",
+            "Power quality solutions"
+        ],
+        "keyProducts": [
+            "Electrical Panels & Switchgear",
+            "Industrial Cables & Wires",
+            "LED Lighting Systems",
+            "VFDs & Smart Sensors"
+        ],
+        "websites": [
+            {
+                "url": "www.jigishaelectricals.com",
+                "status": "ACTIVE"
+            },
+            {
+                "url": "www.jigishaelectronics.com",
+                "status": "ACTIVE"
+            }
+        ],
+        "email": "info@jigisha.in",
+        "relatedIndustries": [
+            "railways",
+            "metro-rail",
+            "manufacturing",
+            "energy"
+        ],
+        "certifications": [
+            "BIS Registered",
+            "RDSO Approved"
+        ]
+    },
+    {
+        "id": "11",
+        "number": "11",
+        "name": "Jigisha Automobiles Pvt Ltd",
+        "slug": "jigisha-automobiles",
+        "sector": "Automotive / EV",
+        "categoryColor": "#2A3A7A",
+        "tagline": "Driving Industrial Mobility",
+        "description": "Automotive and electric vehicle subsidiary of Jigisha Group. Supplies vehicle spare parts, EV charging components, lubricants, and automotive consumables to industrial and commercial fleets.",
+        "scopeOfWork": [
+            "Automotive spare parts and accessories",
+            "EV charging infrastructure components",
+            "Lubricants and consumables for industrial fleets",
+            "Tyres, brakes, and suspension components",
+            "Fleet maintenance support",
+            "AMC for industrial and commercial vehicles"
+        ],
+        "keyProducts": [
+            "Vehicle Spare Parts",
+            "EV Charging Components",
+            "Automotive Lubricants",
+            "Tyres & Brakes"
+        ],
+        "websites": [
+            {
+                "url": "www.jigishaautomobiles.com",
+                "status": "ACTIVE"
+            }
+        ],
+        "email": "info@jigisha.in",
+        "relatedIndustries": [
+            "manufacturing",
+            "logistics"
+        ],
+        "certifications": []
+    },
+    {
+        "id": "12",
+        "number": "12",
+        "name": "Jigisha Green Pvt Ltd",
+        "slug": "jigisha-green",
+        "sector": "Renewable Energy / ESG",
+        "categoryColor": "#2E6B3E",
+        "tagline": "Clean Energy. Green Future.",
+        "description": "Jigisha Group's renewable energy and ESG subsidiary. Provides solar energy solutions, Bio-CNG systems, energy monitoring, and sustainability consulting for industrial clients.",
+        "scopeOfWork": [
+            "Solar panel supply and installation (SITC)",
+            "Bio-CNG plant equipment and commissioning",
+            "Energy monitoring and management systems",
+            "Solar-powered railway station solutions",
+            "ESG consulting and compliance",
+            "Green building solutions",
+            "Carbon footprint measurement and offsetting"
+        ],
+        "keyProducts": [
+            "Solar Panels & Components",
+            "Bio-CNG Equipment",
+            "Energy Monitoring Systems",
+            "Solar Pumps"
+        ],
+        "websites": [
+            {
+                "url": "www.jigisha.green",
+                "status": "ACTIVE"
+            }
+        ],
+        "email": "info@jigisha.green",
+        "relatedIndustries": [
+            "green-energy",
+            "energy",
+            "construction"
+        ],
+        "certifications": [
+            "MNRE Registered"
+        ]
+    },
+    {
+        "id": "13",
+        "number": "13",
+        "name": "Jigisha Technologies Pvt Ltd",
+        "slug": "jigisha-technologies",
+        "sector": "Semiconductors / Robotics",
+        "categoryColor": "#2A3A7A",
+        "tagline": "Advanced Technology for Industry",
+        "description": "High-technology subsidiary of Jigisha Group focused on semiconductor components, robotics, automation systems, and advanced manufacturing technologies.",
+        "scopeOfWork": [
+            "Semiconductor components and IC supply",
+            "Industrial robotics and automation",
+            "Advanced sensor and control systems",
+            "PCB and electronic assembly",
+            "Technology consulting for Industry 4.0",
+            "Robotics for railway and defence applications"
+        ],
+        "keyProducts": [
+            "Semiconductor ICs",
+            "Industrial Robots",
+            "Automation Systems",
+            "Advanced Sensors"
+        ],
+        "websites": [
+            {
+                "url": "www.jigisha.technology",
+                "status": "ACTIVE"
+            }
+        ],
+        "email": "info@jigisha.in",
+        "relatedIndustries": [
+            "infotech",
+            "manufacturing",
+            "aerospace-defence"
+        ],
+        "certifications": []
+    },
+    {
+        "id": "14",
+        "number": "14",
+        "name": "Jigisha Media Vision Pvt Ltd",
+        "slug": "jigisha-media-vision",
+        "sector": "Media / Content / News",
+        "categoryColor": "#2A3A7A",
+        "tagline": "Industrial Universe in Every Story",
+        "description": "Media and content production subsidiary of Jigisha Group. Operates In-News (innews.org), industrial publications, corporate communications, and digital media across all Jigisha properties.",
+        "scopeOfWork": [
+            "In-News media platform (innews.org / innews.world)",
+            "Industrial magazine and trade publications",
+            "Corporate communications and PR",
+            "Video production and content creation",
+            "Digital media strategy",
+            "Industrial thought leadership content"
+        ],
+        "keyProducts": [
+            "In-News Platform",
+            "Industrial Magazine",
+            "Corporate Content Production",
+            "Digital Media Services"
+        ],
+        "websites": [
+            {
+                "url": "www.jigisha.media",
+                "status": "ACTIVE"
+            },
+            {
+                "url": "www.innews.org",
+                "status": "ACTIVE"
+            },
+            {
+                "url": "www.innews.world",
+                "status": "ACTIVE"
+            }
+        ],
+        "email": "info@jigisha.media",
+        "relatedIndustries": [
+            "infotech"
+        ],
+        "certifications": []
+    },
+    {
+        "id": "15",
+        "number": "15",
+        "name": "Jigisha Engineering Pvt Ltd",
+        "slug": "jigisha-engineering",
+        "sector": "EPC / Civil / Infrastructure",
+        "categoryColor": "#4A3020",
+        "tagline": "Engineering India's Infrastructure",
+        "description": "EPC and civil engineering subsidiary of Jigisha Group. Manages full engineering, procurement, and construction projects for railways, metro, industrial, and commercial sectors.",
+        "scopeOfWork": [
+            "EPC (Engineering, Procurement, Construction) contracts",
+            "Civil infrastructure for railway stations and depots",
+            "Project Management Consultancy (PMC)",
+            "Site assessment and technical feasibility",
+            "Turnkey construction for industrial plants",
+            "Green building construction",
+            "Road and infrastructure projects"
+        ],
+        "keyProducts": [
+            "EPC Project Management",
+            "Civil Construction",
+            "Structural Engineering",
+            "Infrastructure Development"
+        ],
+        "websites": [
+            {
+                "url": "www.jigisha.engineering",
+                "status": "ACTIVE"
+            }
+        ],
+        "email": "info@jigisha.engineering",
+        "relatedIndustries": [
+            "construction",
+            "railways",
+            "energy"
+        ],
+        "certifications": [
+            "ISO 9001:2015"
+        ]
+    },
+    {
+        "id": "16",
+        "number": "16",
+        "name": "Jigisha Envirocare Pvt Ltd",
+        "slug": "jigisha-envirocare",
+        "sector": "Environment / EHS",
+        "categoryColor": "#2E6B3E",
+        "tagline": "Protecting Industry. Protecting the Planet.",
+        "description": "Environmental and EHS (Environment, Health & Safety) subsidiary of Jigisha Group. Provides environmental compliance, EHS consulting, waste management, and sustainability services.",
+        "scopeOfWork": [
+            "Environmental impact assessment",
+            "EHS compliance consulting",
+            "Industrial waste management solutions",
+            "Water treatment systems",
+            "Pollution control equipment supply",
+            "Sustainability and ESG reporting",
+            "Environmental monitoring systems"
+        ],
+        "keyProducts": [
+            "Pollution Control Equipment",
+            "Water Treatment Systems",
+            "EHS Monitoring Systems",
+            "Environmental Instruments"
+        ],
+        "websites": [
+            {
+                "url": "www.jigishaenviro.com",
+                "status": "ACTIVE"
+            }
+        ],
+        "email": "info@jigisha.in",
+        "relatedIndustries": [
+            "construction",
+            "green-energy",
+            "manufacturing"
+        ],
+        "certifications": [
+            "EHS Accredited"
+        ]
+    },
+    {
+        "id": "17",
+        "number": "17",
+        "name": "Jigisha Infin Pvt Ltd",
+        "slug": "jigisha-infin",
+        "sector": "Finance / Risk Advisory",
+        "categoryColor": "#3A3A6A",
+        "tagline": "Financial Intelligence for Industry",
+        "description": "Financial services and risk advisory subsidiary of Jigisha Group. Provides trade finance, project finance structuring, working capital solutions, insurance, and risk management.",
+        "scopeOfWork": [
+            "Trade finance facilitation",
+            "Project finance advisory and structuring",
+            "Working capital and supply chain finance",
+            "Industrial operations insurance",
+            "Risk assessment and mitigation",
+            "Financial planning for MSMEs",
+            "Contract negotiation support"
+        ],
+        "keyProducts": [
+            "Trade Finance Advisory",
+            "Project Finance Structuring",
+            "Working Capital Solutions",
+            "Risk Advisory Services"
+        ],
+        "websites": [],
+        "email": "info@jigisha.in",
+        "relatedIndustries": [
+            "others"
+        ],
+        "certifications": []
+    },
+    {
+        "id": "18",
+        "number": "18",
+        "name": "Jigisha Logistics Pvt Ltd",
+        "slug": "jigisha-logistics",
+        "sector": "Logistics / Warehousing",
+        "categoryColor": "#3A3A6A",
+        "tagline": "Delivering India. Industrial Grade.",
+        "description": "Logistics and warehousing subsidiary of Jigisha Group. Manages supply chain logistics, multimodal freight, warehousing, cold chain, and last-mile delivery for industrial and pharmaceutical clients.",
+        "scopeOfWork": [
+            "Multimodal freight management",
+            "Industrial warehousing (200+ specialised warehouses)",
+            "Cold chain logistics for pharma and agro",
+            "Last-mile delivery for industrial supply",
+            "EXIM documentation and customs clearance",
+            "Supply chain optimisation consulting",
+            "Specialised transport for heavy industrial goods"
+        ],
+        "keyProducts": [
+            "Freight Management",
+            "Warehousing Services",
+            "Cold Chain Solutions",
+            "Supply Chain Services"
+        ],
+        "websites": [],
+        "email": "info@jigisha.in",
+        "relatedIndustries": [
+            "logistics",
+            "healthcare",
+            "agriculture"
+        ],
+        "certifications": []
+    },
+    {
+        "id": "19",
+        "number": "19",
+        "name": "Jigisha Industrial Services Pvt Ltd",
+        "slug": "jigisha-industrial-services",
+        "sector": "Industrial & Commercial Services",
+        "categoryColor": "#4A3020",
+        "tagline": "Total Industrial Support. Pan-India.",
+        "description": "Comprehensive industrial and commercial services subsidiary. Provides facility management, AMC, BMRO, ICBMRO, commercial fit-outs, and campus management services across India.",
+        "scopeOfWork": [
+            "Facility Management (FM) — industrial and commercial",
+            "ICBMRO services for industrial plant equipment",
+            "BMRO (Breakdown Maintenance, Repair & Overhaul)",
+            "AMC (Annual Maintenance Contracts) for plants and machinery",
+            "Commercial office fit-outs and campuses",
+            "IT infrastructure management for industrial sites",
+            "Manpower services for industrial operations"
+        ],
+        "keyProducts": [
+            "Facility Management Services",
+            "Industrial AMC",
+            "ICBMRO Services",
+            "Commercial Fit-Out Services"
+        ],
+        "websites": [
+            {
+                "url": "www.jigisha.services",
+                "status": "ACTIVE"
+            }
+        ],
+        "email": "info@jigisha.services",
+        "relatedIndustries": [
+            "manufacturing",
+            "construction",
+            "railways",
+            "metro-rail"
+        ],
+        "certifications": [
+            "ISO 9001:2015",
+            "ISO 14001"
+        ]
+    }
+]

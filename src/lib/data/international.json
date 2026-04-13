@@ -1,0 +1,334 @@
+[
+    {
+        "slug": "import",
+        "title": "Import",
+        "eyebrow": "Global Sourcing",
+        "icon": "📥",
+        "description": "Jigisha International sources industrial machinery, raw materials, electronic components, and specialised equipment from global manufacturers — bringing world-class products to India's industrial buyers.",
+        "offerings": [
+            "Industrial machinery from Germany, Japan, and South Korea",
+            "Electronic components and semiconductor ICs from Taiwan and USA",
+            "Specialised railway and metro components from European OEMs",
+            "Pharmaceutical raw materials and APIs from global suppliers",
+            "Agricultural machinery and precision irrigation equipment",
+            "Green energy components — solar panels, inverters, batteries"
+        ],
+        "highlights": [
+            {
+                "label": "Source Countries",
+                "value": "15+"
+            },
+            {
+                "label": "EXIM",
+                "value": "Certified"
+            },
+            {
+                "label": "Customs",
+                "value": "Clearance Support"
+            },
+            {
+                "label": "Delivery",
+                "value": "Pan-India"
+            }
+        ]
+    },
+    {
+        "slug": "export",
+        "title": "Export",
+        "eyebrow": "Made in India",
+        "icon": "📤",
+        "description": "Jigisha International exports Indian-manufactured industrial products, railway components, precision parts, and agro-industrial goods to buyers in 15+ target countries — championing Make in India on the global stage.",
+        "offerings": [
+            "RDSO-approved railway components to international rail operators",
+            "Precision CNC machined parts for global OEMs",
+            "Electrical panels, switchgear, and cables to Middle East and Africa",
+            "Agro inputs and processed agricultural products",
+            "Pharmaceutical APIs and excipients to regulated markets",
+            "Green energy components — solar panels and mounting structures"
+        ],
+        "highlights": [
+            {
+                "label": "Target Markets",
+                "value": "15 Countries"
+            },
+            {
+                "label": "Make in India",
+                "value": "Certified"
+            },
+            {
+                "label": "EXIM",
+                "value": "Documentation"
+            },
+            {
+                "label": "Logistics",
+                "value": "Multimodal"
+            }
+        ]
+    },
+    {
+        "slug": "icbmro",
+        "title": "ICBMRO International",
+        "eyebrow": "Cross-Border Maintenance",
+        "icon": "🔧",
+        "description": "Jigisha Group extends its ICBMRO expertise beyond India — providing Inspection, Condition-Based Monitoring, Repair & Overhaul services for railway, metro, and industrial assets in international markets.",
+        "offerings": [
+            "Rolling stock ICBMRO for international rail operators",
+            "Industrial plant maintenance for overseas Indian-owned facilities",
+            "Condition monitoring and predictive maintenance services",
+            "Spare parts supply for international ICBMRO contracts",
+            "Technical manpower deployment for overseas maintenance projects",
+            "Remote monitoring and diagnostics via JiSHAbot platform"
+        ],
+        "highlights": [
+            {
+                "label": "Coverage",
+                "value": "15+ Countries"
+            },
+            {
+                "label": "Service",
+                "value": "ICBMRO"
+            },
+            {
+                "label": "Remote",
+                "value": "Monitoring"
+            },
+            {
+                "label": "Support",
+                "value": "24×7"
+            }
+        ]
+    },
+    {
+        "slug": "ecommerce",
+        "title": "E-Commerce",
+        "eyebrow": "Global Procurement Platform",
+        "icon": "🛒",
+        "description": "Jigisha's global e-commerce platform enables international buyers to procure Indian industrial products online — with full EXIM documentation, customs support, and international logistics handled end-to-end.",
+        "offerings": [
+            "Online catalogue of 3M+ Indian industrial products",
+            "Multi-currency pricing and international payment support",
+            "Automated EXIM documentation generation",
+            "Real-time order tracking and logistics visibility",
+            "Dedicated international buyer support in 10+ languages",
+            "Integration with jigisha.store for seamless procurement"
+        ],
+        "highlights": [
+            {
+                "label": "Products",
+                "value": "3M+ Listed"
+            },
+            {
+                "label": "Currencies",
+                "value": "Multi-Currency"
+            },
+            {
+                "label": "Languages",
+                "value": "10+ Supported"
+            },
+            {
+                "label": "Platform",
+                "value": "jigisha.store"
+            }
+        ]
+    },
+    {
+        "slug": "logistics",
+        "title": "Overseas Logistics",
+        "eyebrow": "EXIM Logistics",
+        "icon": "🚢",
+        "description": "Jigisha Logistics manages end-to-end overseas freight — from factory to international port, customs clearance, EXIM documentation, and last-mile delivery at the destination country.",
+        "offerings": [
+            "Sea freight — FCL and LCL shipments to 50+ ports",
+            "Air freight for urgent and high-value shipments",
+            "Customs clearance and EXIM documentation",
+            "Letter of Credit (LC) and trade finance coordination",
+            "Dangerous goods and specialised cargo handling",
+            "Real-time shipment tracking and visibility"
+        ],
+        "highlights": [
+            {
+                "label": "Ports",
+                "value": "50+ Covered"
+            },
+            {
+                "label": "Modes",
+                "value": "Sea + Air"
+            },
+            {
+                "label": "EXIM",
+                "value": "Documentation"
+            },
+            {
+                "label": "Tracking",
+                "value": "Real-Time"
+            }
+        ]
+    },
+    {
+        "slug": "contract-manufacturing",
+        "title": "Contract Manufacturing",
+        "eyebrow": "OEM Production",
+        "icon": "🏭",
+        "description": "Jigisha Industries and Jigisha Defense Technologies provide contract manufacturing services for international OEMs — producing precision components, sub-assemblies, and finished goods to international specifications.",
+        "offerings": [
+            "CNC machined components to international drawing and tolerance",
+            "Sheet metal fabrication and welding to AWS/ISO standards",
+            "Electronic sub-assembly and PCB manufacturing",
+            "Precision casting and forging for international OEMs",
+            "Quality certification to ISO, AS9100, and customer-specific standards",
+            "Packaging and export-ready delivery"
+        ],
+        "highlights": [
+            {
+                "label": "Standards",
+                "value": "ISO / AS9100"
+            },
+            {
+                "label": "Capability",
+                "value": "CNC + Fabrication"
+            },
+            {
+                "label": "MOQ",
+                "value": "Flexible"
+            },
+            {
+                "label": "Lead Time",
+                "value": "Competitive"
+            }
+        ]
+    },
+    {
+        "slug": "joint-venture",
+        "title": "Joint Venture",
+        "eyebrow": "Strategic Partnerships",
+        "icon": "🤝",
+        "description": "Jigisha International facilitates joint ventures between Indian and international industrial companies — bringing together complementary capabilities, market access, and technology for mutual growth.",
+        "offerings": [
+            "JV structuring and legal framework advisory",
+            "Market entry support for international companies in India",
+            "Technology licensing and transfer facilitation",
+            "Manufacturing JV setup and operations management",
+            "Distribution JV for Indian products in international markets",
+            "Government liaison and regulatory compliance support"
+        ],
+        "highlights": [
+            {
+                "label": "JV Models",
+                "value": "Multiple"
+            },
+            {
+                "label": "Markets",
+                "value": "India + 15 Countries"
+            },
+            {
+                "label": "Support",
+                "value": "End-to-End"
+            },
+            {
+                "label": "Legal",
+                "value": "Advisory Included"
+            }
+        ]
+    },
+    {
+        "slug": "collaboration",
+        "title": "Collaboration",
+        "eyebrow": "Technology & Co-Development",
+        "icon": "🔬",
+        "description": "Jigisha Group actively seeks technology licensing, co-development, and research collaboration with international industrial and technology companies to bring cutting-edge solutions to India.",
+        "offerings": [
+            "Technology licensing for Indian manufacturing",
+            "Co-development of industrial products and systems",
+            "R&D collaboration with international research institutions",
+            "Technology transfer for Make in India initiatives",
+            "Joint product development for Indian and global markets",
+            "IP protection and commercialisation support"
+        ],
+        "highlights": [
+            {
+                "label": "Focus",
+                "value": "Technology Transfer"
+            },
+            {
+                "label": "IP",
+                "value": "Protection Support"
+            },
+            {
+                "label": "Markets",
+                "value": "India + Global"
+            },
+            {
+                "label": "Sectors",
+                "value": "Industrial + Defence"
+            }
+        ]
+    },
+    {
+        "slug": "outsourcing",
+        "title": "Outsourcing",
+        "eyebrow": "Business Process Outsourcing",
+        "icon": "📋",
+        "description": "Jigisha Group offers business process and manufacturing outsourcing services to international clients — leveraging India's cost advantage, skilled workforce, and industrial infrastructure.",
+        "offerings": [
+            "Manufacturing outsourcing — components and sub-assemblies",
+            "Procurement outsourcing — sourcing from India's vendor network",
+            "Supply chain management outsourcing",
+            "Industrial services outsourcing — AMC, ICBMRO, FM",
+            "IT and digital services outsourcing via Jigisha Infotech",
+            "Back-office and administrative process outsourcing"
+        ],
+        "highlights": [
+            {
+                "label": "Cost",
+                "value": "India Advantage"
+            },
+            {
+                "label": "Workforce",
+                "value": "Skilled Engineers"
+            },
+            {
+                "label": "Services",
+                "value": "Manufacturing + IT"
+            },
+            {
+                "label": "SLA",
+                "value": "Contractual"
+            }
+        ]
+    },
+    {
+        "slug": "markets",
+        "title": "Target Markets",
+        "eyebrow": "Global Footprint",
+        "icon": "🌍",
+        "description": "Jigisha International is executing a phased market entry strategy across 15 target countries — building trade relationships, JV partnerships, and export channels in each region.",
+        "offerings": [
+            "USA & Canada — industrial components, railway parts, pharma",
+            "UK & Europe — precision manufacturing, green energy, defence",
+            "UAE & Middle East — industrial supply, EPC, ICBMRO",
+            "Germany & Japan — technology collaboration, OEM partnerships",
+            "South Korea & Taiwan — semiconductor, electronics, automation",
+            "Australia & South-East Asia — agro, mining, industrial supply",
+            "Nepal & Sri Lanka — railway, construction, industrial supply",
+            "Russia — industrial machinery, railway components"
+        ],
+        "highlights": [
+            {
+                "label": "Countries",
+                "value": "15 Targets"
+            },
+            {
+                "label": "Regions",
+                "value": "6 Global"
+            },
+            {
+                "label": "Active",
+                "value": "3 Markets"
+            },
+            {
+                "label": "Pipeline",
+                "value": "12 Markets"
+            }
+        ]
+    }
+]

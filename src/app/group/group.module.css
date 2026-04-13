@@ -1,0 +1,226 @@
+/* ============================================================
+   GROUP & SUBSIDIARIES SHARED CSS
+   ============================================================ */
+
+.pageWrapper {
+    background: #ffffff;
+}
+
+.contentSection {
+    padding: var(--space-20) 0;
+}
+
+.contentSection.light {
+    background: #ffffff;
+}
+
+.contentSection.tinted {
+    background: var(--color-neutral-050);
+}
+
+.inner {
+    max-width: var(--content-max);
+    margin-inline: auto;
+    padding-inline: var(--gutter-mobile);
+}
+
+@media (min-width: 768px) {
+    .inner {
+        padding-inline: var(--gutter-tablet);
+    }
+}
+
+@media (min-width: 1280px) {
+    .inner {
+        padding-inline: var(--gutter-desktop);
+    }
+}
+
+/* ── Typography ── */
+.sectionEyebrow {
+    display: block;
+    font-size: var(--text-label-sm);
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-accent-600);
+    margin-bottom: var(--space-3);
+    text-align: center;
+}
+
+.sectionHeading {
+    font-size: var(--text-heading-xl);
+    font-weight: 700;
+    color: var(--color-neutral-900);
+    line-height: 1.2;
+    margin-bottom: var(--space-10);
+    text-align: center;
+}
+
+/* ── Subsidiary Index Grid ── */
+.subGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+}
+
+@media (min-width: 640px) {
+    .subGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .subGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 1280px) {
+    .subGrid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.subCard {
+    border: 1px solid var(--color-neutral-200);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+    background: #ffffff;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow var(--duration-standard) var(--easing-default),
+        transform var(--duration-standard) var(--easing-default),
+        border-color var(--duration-standard) var(--easing-default);
+}
+
+.subCard:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--color-accent-400);
+}
+
+.subLogoMock {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-md);
+    background: var(--color-primary-050);
+    color: var(--color-primary-800);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: var(--font-display);
+    flex-shrink: 0;
+}
+
+/* Logo + badge row at top of subsidiary card */
+.subCardTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+}
+
+.subTitle {
+    font-size: var(--text-heading-sm);
+    font-weight: 700;
+    color: var(--color-neutral-900);
+    margin-bottom: var(--space-2);
+}
+
+.subFocus {
+    font-size: var(--text-label-sm);
+    font-weight: 600;
+    color: var(--color-neutral-500);
+    text-transform: uppercase;
+    margin-bottom: var(--space-2);
+}
+
+.subDesc {
+    font-size: var(--text-body-sm);
+    color: var(--color-neutral-600);
+    line-height: 1.5;
+    margin-bottom: var(--space-4);
+    flex: 1;
+}
+
+.subLink {
+    font-size: var(--text-label-md);
+    color: var(--color-primary-600);
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+}
+
+/* ── Dynamic Page Styles ── */
+.detailGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
+    margin-bottom: var(--space-12);
+}
+
+@media (min-width: 1024px) {
+    .detailGrid {
+        grid-template-columns: 2fr 1fr;
+    }
+}
+
+.detailHeading {
+    font-size: var(--text-heading-xl);
+    font-weight: 700;
+    color: var(--color-neutral-900);
+    margin-bottom: var(--space-6);
+}
+
+.detailBody {
+    font-size: var(--text-body-lg);
+    color: var(--color-neutral-700);
+    line-height: 1.7;
+    margin-bottom: var(--space-4);
+}
+
+.sidebar {
+    background: var(--color-neutral-050);
+    border: 1px solid var(--color-neutral-200);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+    height: max-content;
+}
+
+.sidebarHeading {
+    font-size: var(--text-label-lg);
+    font-weight: 700;
+    color: var(--color-neutral-900);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: var(--space-4);
+    padding-bottom: var(--space-3);
+    border-bottom: 2px solid var(--color-accent-500);
+}
+
+.productList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.productItem {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--text-body-md);
+    color: var(--color-neutral-800);
+}
+
+.productIcon {
+    color: var(--color-accent-600);
+}

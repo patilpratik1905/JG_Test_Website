@@ -1,0 +1,301 @@
+[
+    {
+        "id": "PRD-RLW-001",
+        "name": "OHE Dropper Clamp Assembly (RDSO Approved)",
+        "category": "Railway Components",
+        "subCategory": "OHE Components",
+        "sector": "railways",
+        "subsidiarySlug": "jigisha-railtech",
+        "description": "RDSO-approved dropper clamp assembly for 25kV AC overhead equipment. Suitable for BG traction lines.",
+        "unit": "Set",
+        "rdsoRef": "RDSO/PE/SPEC/TI/0001",
+        "gemListed": true,
+        "irepsListed": true,
+        "status": "active",
+        "tags": [
+            "OHE",
+            "RDSO",
+            "Railway",
+            "Traction"
+        ]
+    },
+    {
+        "id": "PRD-RLW-002",
+        "name": "Registration Arm — Staggered Type (BG)",
+        "category": "Railway Components",
+        "subCategory": "OHE Components",
+        "sector": "railways",
+        "subsidiarySlug": "jigisha-railtech",
+        "description": "Staggered registration arm for broad gauge OHE. Manufactured to RDSO specification.",
+        "unit": "Nos",
+        "rdsoRef": "RDSO/PE/SPEC/TI/0012",
+        "gemListed": true,
+        "irepsListed": true,
+        "status": "active",
+        "tags": [
+            "OHE",
+            "RDSO",
+            "Railway"
+        ]
+    },
+    {
+        "id": "PRD-RLW-003",
+        "name": "KAWACH Antenna Unit (Trackside)",
+        "category": "Railway Components",
+        "subCategory": "Signaling Equipment",
+        "sector": "railways",
+        "subsidiarySlug": "jigisha-railtech",
+        "description": "Trackside antenna unit for KAWACH Automatic Train Protection system. Certified for Indian Railways deployment.",
+        "unit": "Nos",
+        "rdsoRef": "RDSO/SPN/TC/0001",
+        "gemListed": false,
+        "irepsListed": true,
+        "status": "active",
+        "tags": [
+            "KAWACH",
+            "Signaling",
+            "ATP",
+            "Railway"
+        ]
+    },
+    {
+        "id": "PRD-RLW-004",
+        "name": "Bogie Side Frame — ICF Coach",
+        "category": "Railway Components",
+        "subCategory": "Rolling Stock Parts",
+        "sector": "railways",
+        "subsidiarySlug": "jigisha-railtech",
+        "description": "Cast steel bogie side frame for ICF design coaches. Manufactured to RDSO drawing.",
+        "unit": "Nos",
+        "rdsoRef": "RDSO/2002/CG-0001",
+        "gemListed": true,
+        "irepsListed": true,
+        "status": "active",
+        "tags": [
+            "Bogie",
+            "ICF",
+            "Rolling Stock",
+            "Railway"
+        ]
+    },
+    {
+        "id": "PRD-ELE-001",
+        "name": "Industrial MCC Panel (415V, 3-Phase)",
+        "category": "Electrical & Electronics",
+        "subCategory": "Panels & Switchgear",
+        "sector": "manufacturing",
+        "subsidiarySlug": "jigisha-electricals-electronics",
+        "description": "Motor Control Centre panel for industrial applications. 415V, 3-phase, IP54 rated. Custom configurations available.",
+        "unit": "Nos",
+        "rdsoRef": null,
+        "gemListed": true,
+        "irepsListed": false,
+        "status": "active",
+        "tags": [
+            "MCC",
+            "Panel",
+            "Electrical",
+            "Industrial"
+        ]
+    },
+    {
+        "id": "PRD-ELE-002",
+        "name": "XLPE Armoured Cable 3.5C × 95 sq.mm",
+        "category": "Electrical & Electronics",
+        "subCategory": "Cables & Wires",
+        "sector": "railways",
+        "subsidiarySlug": "jigisha-electricals-electronics",
+        "description": "XLPE insulated, PVC sheathed, armoured power cable. Suitable for railway station and industrial installations.",
+        "unit": "Metre",
+        "rdsoRef": null,
+        "gemListed": true,
+        "irepsListed": true,
+        "status": "active",
+        "tags": [
+            "Cable",
+            "XLPE",
+            "Armoured",
+            "Electrical"
+        ]
+    },
+    {
+        "id": "PRD-ELE-003",
+        "name": "LED Street Light 100W (IP66, 5 Year Warranty)",
+        "category": "Electrical & Electronics",
+        "subCategory": "LED Lighting",
+        "sector": "construction",
+        "subsidiarySlug": "jigisha-electricals-electronics",
+        "description": "100W LED street light with IP66 protection. Suitable for railway stations, industrial yards, and road lighting.",
+        "unit": "Nos",
+        "rdsoRef": null,
+        "gemListed": true,
+        "irepsListed": false,
+        "status": "active",
+        "tags": [
+            "LED",
+            "Lighting",
+            "Street Light",
+            "IP66"
+        ]
+    },
+    {
+        "id": "PRD-ELE-004",
+        "name": "Variable Frequency Drive (VFD) 7.5kW",
+        "category": "Electrical & Electronics",
+        "subCategory": "VFD & Sensors",
+        "sector": "manufacturing",
+        "subsidiarySlug": "jigisha-electricals-electronics",
+        "description": "7.5kW VFD for industrial motor control. Built-in EMC filter, RS485 Modbus communication.",
+        "unit": "Nos",
+        "rdsoRef": null,
+        "gemListed": false,
+        "irepsListed": false,
+        "status": "active",
+        "tags": [
+            "VFD",
+            "Motor Control",
+            "Automation",
+            "Industrial"
+        ]
+    },
+    {
+        "id": "PRD-MEC-001",
+        "name": "SKF Deep Groove Ball Bearing 6205-2RS",
+        "category": "Mechanical & Industrial",
+        "subCategory": "Bearings & Seals",
+        "sector": "manufacturing",
+        "subsidiarySlug": "jigisha-enterprises",
+        "description": "SKF 6205-2RS deep groove ball bearing. Rubber sealed, pre-lubricated. Suitable for motors, pumps, and conveyors.",
+        "unit": "Nos",
+        "rdsoRef": null,
+        "gemListed": false,
+        "irepsListed": false,
+        "status": "active",
+        "tags": [
+            "Bearing",
+            "SKF",
+            "Mechanical",
+            "Industrial"
+        ]
+    },
+    {
+        "id": "PRD-MEC-002",
+        "name": "High Tensile Bolt M20 × 80 (Grade 8.8)",
+        "category": "Mechanical & Industrial",
+        "subCategory": "Fasteners",
+        "sector": "railways",
+        "subsidiarySlug": "jigisha-enterprises",
+        "description": "Grade 8.8 high tensile hex bolt M20 × 80mm. Hot-dip galvanised. Used in railway track and structural applications.",
+        "unit": "Kg",
+        "rdsoRef": null,
+        "gemListed": true,
+        "irepsListed": true,
+        "status": "active",
+        "tags": [
+            "Fastener",
+            "Bolt",
+            "High Tensile",
+            "Railway"
+        ]
+    },
+    {
+        "id": "PRD-MEC-003",
+        "name": "Hydraulic Cylinder 100mm Bore × 500mm Stroke",
+        "category": "Mechanical & Industrial",
+        "subCategory": "Hydraulics & Pneumatics",
+        "sector": "manufacturing",
+        "subsidiarySlug": "jigisha-industries",
+        "description": "Double-acting hydraulic cylinder. 100mm bore, 500mm stroke, 250 bar working pressure. Custom configurations available.",
+        "unit": "Nos",
+        "rdsoRef": null,
+        "gemListed": false,
+        "irepsListed": false,
+        "status": "active",
+        "tags": [
+            "Hydraulic",
+            "Cylinder",
+            "Industrial",
+            "Mechanical"
+        ]
+    },
+    {
+        "id": "PRD-GRN-001",
+        "name": "Solar Panel 540W Mono PERC (Tier-1)",
+        "category": "Green Energy",
+        "subCategory": "Solar Components",
+        "sector": "green-energy",
+        "subsidiarySlug": "jigisha-green",
+        "description": "540W monocrystalline PERC solar panel. Tier-1 manufacturer. Suitable for rooftop, ground-mount, and railway station solar projects.",
+        "unit": "Nos",
+        "rdsoRef": null,
+        "gemListed": true,
+        "irepsListed": false,
+        "status": "active",
+        "tags": [
+            "Solar",
+            "Renewable",
+            "Green Energy",
+            "PERC"
+        ]
+    },
+    {
+        "id": "PRD-GRN-002",
+        "name": "Solar Pump Controller 7.5HP (MNRE Approved)",
+        "category": "Green Energy",
+        "subCategory": "Solar Components",
+        "sector": "agriculture",
+        "subsidiarySlug": "jigisha-green",
+        "description": "MNRE-approved solar pump controller for 7.5HP submersible pumps. Suitable for agricultural irrigation and rural water supply.",
+        "unit": "Nos",
+        "rdsoRef": null,
+        "gemListed": true,
+        "irepsListed": false,
+        "status": "active",
+        "tags": [
+            "Solar Pump",
+            "MNRE",
+            "Agriculture",
+            "Irrigation"
+        ]
+    },
+    {
+        "id": "PRD-AGR-001",
+        "name": "Drip Irrigation Kit — 1 Acre (Complete Set)",
+        "category": "Agro Inputs",
+        "subCategory": "Irrigation Equipment",
+        "sector": "agriculture",
+        "subsidiarySlug": "jigisha-agro-industries",
+        "description": "Complete drip irrigation kit for 1 acre. Includes main line, sub-main, drippers, filters, and fittings. Suitable for vegetables and horticulture.",
+        "unit": "Set",
+        "rdsoRef": null,
+        "gemListed": false,
+        "irepsListed": false,
+        "status": "active",
+        "tags": [
+            "Drip Irrigation",
+            "Agriculture",
+            "FPO",
+            "Irrigation"
+        ]
+    },
+    {
+        "id": "PRD-DEF-001",
+        "name": "Precision Machined Aluminium Housing (Defence Grade)",
+        "category": "Defence & Aerospace",
+        "subCategory": "Precision Components",
+        "sector": "aerospace-defence",
+        "subsidiarySlug": "jigisha-defense-technologies",
+        "description": "CNC-machined aluminium housing for defence electronics. Manufactured to drawing. Material: Al 6061-T6. Surface: Hard anodised.",
+        "unit": "Nos",
+        "rdsoRef": null,
+        "gemListed": false,
+        "irepsListed": false,
+        "status": "active",
+        "tags": [
+            "Defence",
+            "Precision",
+            "CNC",
+            "Aerospace"
+        ]
+    }
+]

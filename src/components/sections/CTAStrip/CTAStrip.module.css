@@ -1,0 +1,205 @@
+/* ============================================================
+   CTA STRIP — Full-bleed call-to-action section
+   Variants: gold, navy, dark
+   ============================================================ */
+.ctaStrip {
+    padding: var(--space-16) 0;
+}
+
+.ctaStrip.gold {
+    background: var(--color-accent-500);
+}
+
+.ctaStrip.navy {
+    background: var(--color-primary-800);
+}
+
+.ctaStrip.dark {
+    background: var(--color-primary-900);
+}
+
+.ctaStrip.white {
+    background: #ffffff;
+    border-top: 1px solid var(--color-neutral-200);
+}
+
+.inner {
+    max-width: var(--content-max);
+    margin-inline: auto;
+    padding-inline: var(--gutter-mobile);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+    align-items: flex-start;
+}
+
+@media (min-width: 768px) {
+    .inner {
+        padding-inline: var(--gutter-tablet);
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+
+@media (min-width: 1280px) {
+    .inner {
+        padding-inline: var(--gutter-desktop);
+    }
+}
+
+.text {
+    max-width: 580px;
+}
+
+.eyebrow {
+    font-size: var(--text-label-sm);
+    font-weight: 600;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    margin-bottom: var(--space-2);
+}
+
+.gold .eyebrow {
+    color: var(--color-primary-800);
+}
+
+.navy .eyebrow {
+    color: var(--color-accent-300);
+}
+
+.dark .eyebrow {
+    color: var(--color-accent-300);
+}
+
+.white .eyebrow {
+    color: var(--color-accent-500);
+}
+
+.heading {
+    font-size: var(--text-heading-xl);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: var(--space-3);
+}
+
+.gold .heading {
+    color: var(--color-primary-900);
+}
+
+.navy .heading,
+.dark .heading {
+    color: #ffffff;
+}
+
+.white .heading {
+    color: var(--color-primary-800);
+}
+
+.body {
+    font-size: var(--text-body-lg);
+    line-height: 1.6;
+}
+
+.gold .body {
+    color: var(--color-primary-800);
+}
+
+.navy .body,
+.dark .body {
+    color: rgba(255, 255, 255, 0.70);
+}
+
+.white .body {
+    color: var(--color-neutral-600);
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    align-items: flex-start;
+    flex-shrink: 0;
+}
+
+@media (min-width: 640px) {
+    .actions {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+/* ── Primary CTA button ── */
+.btnPrimary {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: 13px 30px;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    font-size: var(--text-label-lg);
+    font-family: var(--font-body);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color var(--duration-standard) var(--easing-default),
+        transform var(--duration-standard) var(--easing-default);
+}
+
+.btnPrimary:hover {
+    transform: translateY(-1px);
+}
+
+.gold .btnPrimary {
+    background: var(--color-primary-900);
+    color: #ffffff;
+}
+
+.navy .btnPrimary,
+.dark .btnPrimary {
+    background: var(--color-accent-500);
+    color: var(--color-primary-900);
+}
+
+.white .btnPrimary {
+    background: var(--color-primary-800);
+    color: #ffffff;
+}
+
+/* ── Secondary CTA ── */
+.btnSecondary {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: 11px 24px;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    font-size: var(--text-label-lg);
+    font-family: var(--font-body);
+    text-decoration: none;
+    white-space: nowrap;
+    border: 2px solid;
+    transition: opacity var(--duration-standard) var(--easing-default);
+}
+
+.gold .btnSecondary {
+    border-color: var(--color-primary-900);
+    color: var(--color-primary-900);
+    background: transparent;
+}
+
+.navy .btnSecondary,
+.dark .btnSecondary {
+    border-color: rgba(255, 255, 255, 0.35);
+    color: #ffffff;
+    background: transparent;
+}
+
+.white .btnSecondary {
+    border-color: var(--color-primary-600);
+    color: var(--color-primary-600);
+    background: transparent;
+}
+
+.btnSecondary:hover {
+    opacity: 0.80;
+}

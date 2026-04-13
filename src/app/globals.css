@@ -1,0 +1,407 @@
+/* ============================================================
+   JIGISHA GROUP — GLOBAL STYLES
+   www.jigisha.co.in
+   ============================================================ */
+
+/* --- Import Design Tokens ---------------------------------- */
+@import '../styles/tokens.css';
+@import '../styles/rtl.css';
+
+/* --- Google Fonts ------------------------------------------ */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap');
+
+/* --- Box Sizing & Reset ------------------------------------ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Root Defaults ----------------------------------------- */
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-body-lg);
+  line-height: var(--lh-body-lg);
+  color: var(--color-neutral-900);
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* --- Typography Base --------------------------------------- */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-neutral-900);
+}
+
+h1 {
+  font-size: var(--text-heading-xl);
+}
+
+h2 {
+  font-size: var(--text-heading-lg);
+}
+
+h3 {
+  font-size: var(--text-heading-md);
+}
+
+h4 {
+  font-size: var(--text-heading-sm);
+}
+
+h5 {
+  font-size: var(--text-body-xl);
+  font-weight: 600;
+}
+
+h6 {
+  font-size: var(--text-body-lg);
+  font-weight: 600;
+}
+
+p {
+  font-size: var(--text-body-lg);
+  line-height: var(--lh-body-lg);
+  color: var(--color-neutral-700);
+  max-width: 70ch;
+  /* 70 char measure from design spec */
+}
+
+a {
+  color: var(--color-primary-600);
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--easing-default);
+}
+
+a:hover {
+  color: var(--color-primary-500);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-accent-500);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* --- Skip to Main (Accessibility) -------------------------- */
+.skip-to-main {
+  position: absolute;
+  top: -100%;
+  left: var(--space-4);
+  z-index: var(--z-toast);
+  padding: var(--space-3) var(--space-6);
+  background: var(--color-primary-600);
+  color: #ffffff;
+  font-size: var(--text-label-lg);
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  transition: top var(--duration-fast) var(--easing-default);
+}
+
+.skip-to-main:focus {
+  top: var(--space-4);
+}
+
+/* --- Scroll Offset for Sticky Header ----------------------- */
+* {
+  scroll-margin-top: calc(var(--header-height) + var(--space-4));
+}
+
+/* --- Layout Utilities -------------------------------------- */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter-mobile);
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-inline: var(--gutter-tablet);
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    padding-inline: var(--gutter-desktop);
+  }
+}
+
+.content-max {
+  max-width: var(--content-max);
+  margin-inline: auto;
+}
+
+.narrow-max {
+  max-width: var(--narrow-max);
+  margin-inline: auto;
+}
+
+.form-max {
+  max-width: var(--form-max);
+  margin-inline: auto;
+}
+
+/* --- Full Bleed Sections ----------------------------------- */
+.full-bleed {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+/* --- Section Padding --------------------------------------- */
+.section {
+  padding-top: var(--section-py-mobile);
+  padding-bottom: var(--section-py-mobile);
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding-top: var(--section-py-tablet);
+    padding-bottom: var(--section-py-tablet);
+  }
+}
+
+@media (min-width: 1280px) {
+  .section {
+    padding-top: var(--section-py-desktop);
+    padding-bottom: var(--section-py-desktop);
+  }
+}
+
+/* --- Section Eyebrow --------------------------------------- */
+.section-eyebrow {
+  display: inline-block;
+  font-size: var(--text-label-sm);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-accent-500);
+  margin-bottom: var(--space-3);
+}
+
+.section-eyebrow.light {
+  color: var(--color-accent-300);
+}
+
+/* --- Section Header ---------------------------------------- */
+.section-header {
+  text-align: center;
+  max-width: 720px;
+  margin-inline: auto;
+  margin-bottom: var(--space-10);
+}
+
+.section-header h2 {
+  font-size: var(--text-heading-xl);
+  color: var(--color-neutral-900);
+  margin-bottom: var(--space-4);
+}
+
+.section-header.dark h2 {
+  color: #ffffff;
+}
+
+.section-header p {
+  font-size: var(--text-body-lg);
+  color: var(--color-neutral-600);
+  margin-inline: auto;
+}
+
+.section-header.dark p {
+  color: var(--color-primary-200);
+}
+
+/* --- Grid Utilities ---------------------------------------- */
+.grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-5);
+}
+
+@media (min-width: 768px) {
+  .grid-4 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.grid-6 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .grid-6 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* --- Flex Utilities ---------------------------------------- */
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* --- Visibility -------------------------------------------- */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* --- Breadcrumb -------------------------------------------- */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-body-sm);
+  color: var(--color-neutral-600);
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.breadcrumb a {
+  color: var(--color-neutral-600);
+}
+
+.breadcrumb a:hover {
+  color: var(--color-accent-500);
+}
+
+.breadcrumb-sep {
+  color: var(--color-neutral-400);
+  font-size: 10px;
+}
+
+.breadcrumb-current {
+  color: var(--color-neutral-800);
+  font-weight: 600;
+}
+
+/* --- Scrollbar Styling ------------------------------------- */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-neutral-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-neutral-300);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-neutral-400);
+}
+
+/* --- Reduced Motion ---------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* --- Print Styles ------------------------------------------ */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

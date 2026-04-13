@@ -1,0 +1,77 @@
+[
+    {
+        "slug": "trade-finance",
+        "title": "Trade Finance",
+        "eyebrow": "Trade Finance Advisory",
+        "icon": "💱",
+        "description": "Jigisha Infin provides trade finance advisory and facilitation for industrial buyers and exporters — structuring Letters of Credit, bank guarantees, and working capital solutions for smooth trade execution.",
+        "offerings": [
+            "Letter of Credit (LC) structuring and advisory",
+            "Bank Guarantee (BG) facilitation for government tenders",
+            "Export credit and pre-shipment finance",
+            "Import finance and deferred payment structures",
+            "Trade finance documentation and compliance",
+            "Coordination with banks and financial institutions"
+        ]
+    },
+    {
+        "slug": "project-finance",
+        "title": "Project Finance",
+        "eyebrow": "Infrastructure Finance",
+        "icon": "🏗️",
+        "description": "Structured project finance advisory for large-scale infrastructure, EPC, and industrial projects — helping clients access debt, equity, and hybrid financing for capital-intensive developments.",
+        "offerings": [
+            "Project finance structuring for EPC and infrastructure projects",
+            "Debt syndication and bank loan advisory",
+            "Equity and hybrid financing facilitation",
+            "Financial modelling and feasibility analysis",
+            "Government scheme and subsidy identification",
+            "DSCR and project viability assessment"
+        ]
+    },
+    {
+        "slug": "working-capital",
+        "title": "Working Capital",
+        "eyebrow": "Supply Chain Finance",
+        "icon": "💰",
+        "description": "Working capital and supply chain finance solutions for industrial buyers, MSMEs, and vendors — ensuring smooth procurement cycles without cash flow constraints.",
+        "offerings": [
+            "Invoice discounting and factoring for vendors",
+            "Supply chain finance for Jigisha vendor network",
+            "MSME working capital loan advisory",
+            "Cash credit and overdraft facility structuring",
+            "Receivables management and collections support",
+            "Dynamic discounting for early payment benefits"
+        ]
+    },
+    {
+        "slug": "insurance",
+        "title": "Insurance",
+        "eyebrow": "Industrial Insurance",
+        "icon": "🛡️",
+        "description": "Comprehensive industrial insurance advisory for plant and machinery, cargo, project risks, and liability — ensuring Jigisha clients and vendors are fully protected against operational risks.",
+        "offerings": [
+            "Plant and machinery insurance",
+            "Marine cargo insurance for imports and exports",
+            "Contractor's All Risk (CAR) insurance for EPC projects",
+            "Product liability and professional indemnity",
+            "Workers' compensation and group health insurance",
+            "Business interruption and loss of profit insurance"
+        ]
+    },
+    {
+        "slug": "risk-advisory",
+        "title": "Risk Advisory",
+        "eyebrow": "Risk Management",
+        "icon": "📊",
+        "description": "Comprehensive risk assessment, mitigation planning, and management consulting for industrial enterprises — helping clients identify, quantify, and manage operational, financial, and strategic risks.",
+        "offerings": [
+            "Operational risk assessment for industrial plants",
+            "Supply chain risk mapping and mitigation",
+            "Financial risk analysis and hedging advisory",
+            "Regulatory and compliance risk management",
+            "Counterparty and vendor risk assessment",
+            "Business continuity planning and disaster recovery"
+        ]
+    }
+]

@@ -1,0 +1,275 @@
+[
+    {
+        "id": "railways",
+        "slug": "railways",
+        "title": "Services for Indian Railways",
+        "shortTitle": "Indian Railways",
+        "eyebrow": "Flagship Service",
+        "description": "Complete railway infrastructure solutions including ICBMRO for coaches, wagons & locos, OHE SITC, KAWACH, S&T, Gati Shakti smart systems, and PMU support.",
+        "icon": "Train",
+        "categoryColor": "#1A3A6E",
+        "relatedSubsidiaries": [
+            "jigisha-railtech",
+            "jigisha-electricals-electronics",
+            "jigisha-engineering"
+        ],
+        "relatedIndustries": [
+            "railways",
+            "metro-rail"
+        ],
+        "subServices": [
+            {
+                "slug": "rolling-stock",
+                "title": "Rolling Stock Services",
+                "description": "ICBMRO for coaches, wagons, locomotives, bogies, couplers, and all rolling stock components. RDSO-approved processes."
+            },
+            {
+                "slug": "production-maintenance",
+                "title": "Production & Maintenance Unit Support",
+                "description": "Technical manpower, tooling, and supply support for Indian Railways Production Units and Maintenance Depots."
+            },
+            {
+                "slug": "signaling-telecom",
+                "title": "Railway Signaling & Telecom (S&T)",
+                "description": "Complete S&T solutions including relay-based and electronic interlocking, telecom systems, and SCADA."
+            },
+            {
+                "slug": "ohe-electrical",
+                "title": "OHE & Electrical Works",
+                "description": "Supply, Installation, Testing & Commissioning of Overhead Equipment (OHE) systems. All RDSO-approved components."
+            },
+            {
+                "slug": "station-electrification",
+                "title": "Station Electrification & Smart Energy",
+                "description": "Complete station electrification, LED lighting, solar integration, and smart energy management systems."
+            },
+            {
+                "slug": "kawach-gati-shakti",
+                "title": "KAWACH & Gati Shakti",
+                "description": "Supply and integration support for KAWACH automatic train protection systems and Gati Shakti smart railway infrastructure."
+            },
+            {
+                "slug": "track-machines-spart",
+                "title": "Track Machines, Tower Wagons & SPART",
+                "description": "Supply and maintenance of track maintenance machines, tower wagons, and SPART (Self-Propelled Accident Relief Train) equipment."
+            }
+        ]
+    },
+    {
+        "id": "metro",
+        "slug": "metro",
+        "title": "Services for Metro Rail",
+        "shortTitle": "Metro Rail",
+        "eyebrow": "Metro Rail",
+        "description": "End-to-end metro rail service suite — rolling stock ICBMRO, E&M systems, fare collection, AFC, CBTC, and station electrification.",
+        "icon": "Subway",
+        "categoryColor": "#1A3A6E",
+        "relatedSubsidiaries": [
+            "jigisha-railtech",
+            "jigisha-electricals-electronics"
+        ],
+        "relatedIndustries": [
+            "metro-rail"
+        ],
+        "subServices": [
+            {
+                "slug": "rolling-stock",
+                "title": "Rolling Stock ICBMRO",
+                "description": "Inspection, condition-based monitoring, repair and overhaul for metro coaches, bogies, and traction systems."
+            },
+            {
+                "slug": "station-infrastructure",
+                "title": "Station Infrastructure",
+                "description": "E&M systems, escalators, lifts, platform screen doors, and station electrification for metro stations."
+            },
+            {
+                "slug": "depot-equipment",
+                "title": "Depot Equipment",
+                "description": "Workshop equipment, maintenance tools, and depot infrastructure for metro maintenance depots."
+            },
+            {
+                "slug": "smart-systems",
+                "title": "Smart Systems (AFC/CBTC)",
+                "description": "Automatic Fare Collection, Communication-Based Train Control, and passenger information systems."
+            },
+            {
+                "slug": "green-metro",
+                "title": "Green Metro Solutions",
+                "description": "Solar integration, energy recovery systems, and green building solutions for metro infrastructure."
+            }
+        ]
+    },
+    {
+        "id": "industrial",
+        "slug": "industrial",
+        "title": "Industrial Services",
+        "shortTitle": "Industrial",
+        "eyebrow": "Industrial",
+        "description": "CNC machining, precision fabrication, MRO, industrial automation, and manufacturing support for OEMs, EPCs, and MSMEs.",
+        "icon": "Factory",
+        "categoryColor": "#4A3020",
+        "relatedSubsidiaries": [
+            "jigisha-industries",
+            "jigisha-industrial-services"
+        ],
+        "relatedIndustries": [
+            "manufacturing",
+            "construction"
+        ],
+        "subServices": [
+            {
+                "slug": "manufacturing",
+                "title": "Precision Manufacturing",
+                "description": "CNC machining, sheet metal fabrication, and precision component manufacturing to drawing."
+            },
+            {
+                "slug": "mro",
+                "title": "MRO Services",
+                "description": "Maintenance, Repair & Operations support for industrial plants, machinery, and equipment."
+            },
+            {
+                "slug": "plant-equipment",
+                "title": "Plant & Equipment Supply",
+                "description": "Supply of industrial plant equipment, tools, fixtures, and consumables from 7,500+ approved vendors."
+            },
+            {
+                "slug": "automation",
+                "title": "Industrial Automation",
+                "description": "PLC/SCADA systems, VFD drives, sensor networks, and industrial IoT for smart manufacturing."
+            }
+        ]
+    },
+    {
+        "id": "commercial",
+        "slug": "commercial",
+        "title": "Commercial Services",
+        "shortTitle": "Commercial",
+        "eyebrow": "Commercial",
+        "description": "Facility management, commercial fit-outs, IT infrastructure, and campus management for corporate and institutional clients.",
+        "icon": "BuildingOffice",
+        "categoryColor": "#3A3A6A",
+        "relatedSubsidiaries": [
+            "jigisha-industrial-services"
+        ],
+        "relatedIndustries": [
+            "construction"
+        ],
+        "subServices": [
+            {
+                "slug": "facility-management",
+                "title": "Facility Management",
+                "description": "Integrated FM services for industrial plants, commercial offices, and institutional campuses."
+            },
+            {
+                "slug": "office-fitouts",
+                "title": "Office Fit-Outs",
+                "description": "Turnkey commercial interior fit-outs for corporate offices, co-working spaces, and institutional buildings."
+            },
+            {
+                "slug": "it-infrastructure",
+                "title": "IT Infrastructure",
+                "description": "Structured cabling, server rooms, network infrastructure, and IT fit-outs for commercial and industrial sites."
+            }
+        ]
+    },
+    {
+        "id": "icbmro",
+        "slug": "icbmro",
+        "title": "ICBMRO Operations",
+        "shortTitle": "ICBMRO",
+        "eyebrow": "Specialist Service",
+        "description": "Inspection, Condition-Based Monitoring, Repair & Overhaul — reducing unplanned downtime for critical industrial assets.",
+        "icon": "Wrench",
+        "categoryColor": "#1A3A6E",
+        "relatedSubsidiaries": [
+            "jigisha-railtech",
+            "jigisha-industrial-services"
+        ],
+        "relatedIndustries": [
+            "railways",
+            "metro-rail",
+            "manufacturing"
+        ],
+        "subServices": []
+    },
+    {
+        "id": "bmro",
+        "slug": "bmro",
+        "title": "BMRO Services",
+        "shortTitle": "BMRO",
+        "eyebrow": "Breakdown Response",
+        "description": "Breakdown Maintenance, Repair & Overhaul — rapid response teams for unplanned equipment failures across railway, metro, and industrial sectors.",
+        "icon": "Wrench",
+        "categoryColor": "#1A3A6E",
+        "relatedSubsidiaries": [
+            "jigisha-industrial-services",
+            "jigisha-railtech"
+        ],
+        "relatedIndustries": [
+            "railways",
+            "manufacturing"
+        ],
+        "subServices": []
+    },
+    {
+        "id": "amc",
+        "slug": "amc",
+        "title": "AMC Contracts",
+        "shortTitle": "AMC",
+        "eyebrow": "Long-Term Contracts",
+        "description": "Annual Maintenance Contracts for continuous, uninterrupted performance of railway, metro, and industrial plant operations.",
+        "icon": "ShieldCheck",
+        "categoryColor": "#2E6B3E",
+        "relatedSubsidiaries": [
+            "jigisha-industrial-services",
+            "jigisha-railtech"
+        ],
+        "relatedIndustries": [
+            "railways",
+            "metro-rail",
+            "manufacturing"
+        ],
+        "subServices": []
+    },
+    {
+        "id": "sitc",
+        "slug": "sitc",
+        "title": "SITC Contracts",
+        "shortTitle": "SITC",
+        "eyebrow": "Turnkey Supply",
+        "description": "Supply, Installation, Testing & Commissioning contracts for electrical, mechanical, and railway systems across India.",
+        "icon": "Gear",
+        "categoryColor": "#2A3A7A",
+        "relatedSubsidiaries": [
+            "jigisha-railtech",
+            "jigisha-electricals-electronics",
+            "jigisha-engineering"
+        ],
+        "relatedIndustries": [
+            "railways",
+            "energy",
+            "construction"
+        ],
+        "subServices": []
+    },
+    {
+        "id": "epc",
+        "slug": "epc",
+        "title": "EPC Projects",
+        "shortTitle": "EPC",
+        "eyebrow": "Projects",
+        "description": "Full Engineering, Procurement & Construction for railway stations, metro depots, industrial plants, and commercial building projects.",
+        "icon": "BuildingOffice",
+        "categoryColor": "#4A3020",
+        "relatedSubsidiaries": [
+            "jigisha-engineering",
+            "jigisha-industrial-services"
+        ],
+        "relatedIndustries": [
+            "construction",
+            "railways",
+            "energy"
+        ],
+        "subServices": []
+    }
+]

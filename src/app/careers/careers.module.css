@@ -1,0 +1,260 @@
+/* ============================================================
+   CAREERS SECTION CSS
+   ============================================================ */
+
+.pageWrapper {
+    background: #ffffff;
+}
+
+.contentSection {
+    padding: var(--space-20) 0;
+}
+
+.contentSection.light {
+    background: #ffffff;
+}
+
+.contentSection.tinted {
+    background: var(--color-neutral-050);
+}
+
+.inner {
+    max-width: var(--content-max);
+    margin-inline: auto;
+    padding-inline: var(--gutter-mobile);
+}
+
+@media (min-width: 768px) {
+    .inner {
+        padding-inline: var(--gutter-tablet);
+    }
+}
+
+@media (min-width: 1280px) {
+    .inner {
+        padding-inline: var(--gutter-desktop);
+    }
+}
+
+.sectionEyebrow {
+    display: block;
+    font-size: var(--text-label-sm);
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-accent-600);
+    margin-bottom: var(--space-3);
+    text-align: center;
+}
+
+.sectionHeading {
+    font-size: var(--text-heading-xl);
+    font-weight: 700;
+    color: var(--color-neutral-900);
+    line-height: 1.2;
+    margin-bottom: var(--space-10);
+    text-align: center;
+}
+
+/* Life at Jigisha */
+.cultureGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+    .cultureGrid {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+}
+
+.cultureImg {
+    aspect-ratio: 4/3;
+    background: var(--color-primary-800);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 64px;
+}
+
+.benefitGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+    margin-top: var(--space-8);
+}
+
+@media (min-width: 640px) {
+    .benefitGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .benefitGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.benefitCard {
+    padding: var(--space-6);
+    border: 1px solid var(--color-neutral-200);
+    border-radius: var(--radius-lg);
+    background: #ffffff;
+    text-align: center;
+}
+
+.benefitIcon {
+    font-size: 32px;
+    margin-bottom: var(--space-3);
+}
+
+/* Jobs Listings */
+.jobList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.jobCard {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    padding: var(--space-6);
+    border: 1px solid var(--color-neutral-200);
+    border-radius: var(--radius-md);
+    background: #ffffff;
+    transition: box-shadow var(--duration-fast);
+}
+
+.jobCard:hover {
+    box-shadow: var(--shadow-md);
+    border-color: var(--color-accent-400);
+}
+
+@media (min-width: 768px) {
+    .jobCard {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+
+.jobRole {
+    font-size: var(--text-heading-md);
+    font-weight: 700;
+    color: var(--color-primary-800);
+    margin-bottom: var(--space-1);
+}
+
+.jobMeta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    font-size: var(--text-body-sm);
+    color: var(--color-neutral-600);
+}
+
+.metaItem {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.applyBtn {
+    background: var(--color-accent-500);
+    color: var(--color-primary-900);
+    padding: 10px 24px;
+    font-size: var(--text-label-md);
+    font-weight: 700;
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+/* ── Updated job card layout with badges ── */
+.jobCardMain {
+    flex: 1;
+    min-width: 0;
+}
+
+.jobCardHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+    margin-bottom: var(--space-2);
+}
+
+.jobBadges {
+    display: flex;
+    gap: var(--space-2);
+    flex-shrink: 0;
+    flex-wrap: wrap;
+}
+
+.jobDesc {
+    font-size: var(--text-body-sm);
+    color: var(--color-neutral-600);
+    line-height: 1.6;
+    margin-top: var(--space-3);
+    max-width: 70ch;
+}
+
+.jobCardActions {
+    flex-shrink: 0;
+}
+
+.applyBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    background: var(--color-accent-500);
+    color: var(--color-primary-900);
+    padding: 10px 24px;
+    font-size: var(--text-label-md);
+    font-weight: 700;
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: background-color var(--duration-standard);
+}
+
+.applyBtn:hover {
+    background: var(--color-accent-700);
+    color: var(--color-primary-900);
+}
+
+/* No-fit block */
+.noFitBlock {
+    margin-top: var(--space-12);
+    text-align: center;
+    padding: var(--space-8);
+    background: var(--color-primary-050);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-primary-100);
+}
+
+.noFitBlock h3 {
+    font-size: var(--text-heading-sm);
+    color: var(--color-primary-800);
+    margin-bottom: var(--space-2);
+}
+
+.noFitBlock p {
+    color: var(--color-neutral-600);
+    margin-bottom: var(--space-4);
+    max-width: none;
+}
+
+.noFitBlock a {
+    font-weight: 700;
+    color: var(--color-accent-500);
+}

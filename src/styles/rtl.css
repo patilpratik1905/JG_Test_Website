@@ -1,0 +1,69 @@
+/* ============================================================
+   JIGISHA GROUP — RTL (Right-To-Left) OVERRIDES
+   Applies when html[dir="rtl"] — Arabic and RTL languages
+   Source: Jigisha_Group_UIX_Design_System.md Section 9.2
+   ============================================================ */
+
+[dir="rtl"] {
+
+    /* Flip flex directions */
+    .flex-row {
+        flex-direction: row-reverse;
+    }
+
+    /* Text alignment */
+    text-align: right;
+
+    /* Mirror directional icons (arrows, chevrons) */
+    .icon-directional {
+        transform: scaleX(-1);
+    }
+
+    /* Navigation: flip order */
+    .nav-links {
+        flex-direction: row-reverse;
+    }
+
+    /* Cards: left border becomes right border */
+    .card-quote {
+        border-left: none;
+        border-right: 4px solid var(--color-accent-500);
+        border-radius: 6px 0 0 6px;
+    }
+
+    /* Active nav indicator */
+    .nav-item-active {
+        border-left: none;
+        border-right: 3px solid var(--color-accent-300);
+    }
+
+    /* Mobile nav drawer: slide from opposite side */
+    .mobile-nav-drawer {
+        right: auto;
+        left: 0;
+        transform: translateX(-100%);
+    }
+
+    .mobile-nav-drawer.open {
+        transform: translateX(0);
+    }
+
+    /* Form labels and inputs */
+    .form-label {
+        text-align: right;
+    }
+
+    .input-field {
+        text-align: right;
+    }
+
+    /* Footer columns */
+    .footer-grid {
+        direction: rtl;
+    }
+
+    /* Breadcrumb separator direction */
+    .breadcrumb-separator {
+        transform: scaleX(-1);
+    }
+}

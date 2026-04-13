@@ -1,0 +1,172 @@
+/* ============================================================
+   JIGISHA GROUP — DESIGN TOKENS
+   Source: Jigisha_Group_UIX_Design_System.md v1.0 Section 7
+   www.jigisha.co.in
+   ============================================================ */
+
+:root {
+
+  /* ─── COLORS: PRIMARY (Navy) ──────────────────────────────── */
+  --color-primary-900: #0A1628;  /* Deepest navy — hero, footer */
+  --color-primary-800: #0D1F3C;  /* Primary background sections */
+  --color-primary-700: #112952;  /* Card backgrounds on dark */
+  --color-primary-600: #1A3A6E;  /* Primary button bg, nav bar */
+  --color-primary-500: #1E4A8A;  /* Interactive states, hover on dark */
+  --color-primary-400: #2A5FA0;  /* Links on dark backgrounds */
+  --color-primary-300: #4A80C0;  /* Borders on dark cards */
+  --color-primary-200: #A3C0E0;  /* Muted text on dark */
+  --color-primary-100: #D6E5F5;  /* Light section backgrounds */
+  --color-primary-050: #EDF4FB;  /* Page background tint */
+
+  /* ─── COLORS: ACCENT GOLD (Jigisha Gold) ────────────────────── */
+  --color-accent-900: #5C3D00;   /* Darkest gold — text on light gold */
+  --color-accent-700: #9A6600;   /* Hover state for gold elements */
+  --color-accent-500: #D4920A;   /* PRIMARY accent — CTAs, highlights */
+  --color-accent-400: #E8A820;   /* Active state, icon fills */
+  --color-accent-300: #F5C842;   /* Decorative accents, stat numbers */
+  --color-accent-100: #FDF3D0;   /* Background tints on accent sections */
+
+  /* ─── COLORS: NEUTRAL ────────────────────────────────────────── */
+  --color-neutral-900: #1A1A1A;  /* Primary body text */
+  --color-neutral-800: #2D2D2D;  /* Headings on white */
+  --color-neutral-700: #4A4A4A;  /* Subheadings */
+  --color-neutral-600: #6B6B6B;  /* Secondary text, captions */
+  --color-neutral-500: #8C8C8C;  /* Placeholder text */
+  --color-neutral-400: #B0B0B0;  /* Disabled states */
+  --color-neutral-300: #D0D0D0;  /* Borders, dividers */
+  --color-neutral-200: #E8E8E8;  /* Input backgrounds */
+  --color-neutral-100: #F5F5F5;  /* Section backgrounds */
+  --color-neutral-050: #FAFAFA;  /* Page backgrounds */
+
+  /* ─── COLORS: SEMANTIC ───────────────────────────────────────── */
+  --color-success-500: #1A7A4A;
+  --color-success-100: #D4EDDF;
+  --color-warning-500: #C47A00;
+  --color-warning-100: #FFF3D4;
+  --color-error-500:   #C0392B;
+  --color-error-100:   #FDECEA;
+  --color-info-500:    #1A5A96;
+  --color-info-100:    #D6E8F8;
+
+  /* ─── COLORS: SUBSIDIARY CATEGORY ───────────────────────────── */
+  --color-cat-railway:    #1A3A6E;
+  --color-cat-defence:    #3A4A2E;
+  --color-cat-energy:     #2E6B3E;
+  --color-cat-technology: #2A3A7A;
+  --color-cat-agro:       #6B5A1A;
+  --color-cat-healthcare: #8B2252;
+  --color-cat-engineering:#4A3020;
+  --color-cat-logistics:  #3A3A6A;
+
+  /* ─── TYPOGRAPHY: FONT FAMILIES ──────────────────────────────── */
+  --font-display:       'Inter', 'Noto Sans', system-ui, sans-serif;
+  --font-body:          'Inter', 'Noto Sans', system-ui, sans-serif;
+  --font-mono:          'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+  --font-devanagari:    'Noto Sans Devanagari', 'Hind', sans-serif;
+  --font-gujarati:      'Noto Sans Gujarati', 'Mukta', sans-serif;
+  --font-arabic:        'Noto Sans Arabic', 'Cairo', sans-serif;
+
+  /* ─── TYPOGRAPHY: SIZE SCALE ─────────────────────────────────── */
+  --text-display-2xl:  64px;   /* Hero headline — desktop only */
+  --text-display-xl:   52px;   /* Hero headline — tablet */
+  --text-display-lg:   44px;   /* Page heroes */
+  --text-heading-xl:   36px;   /* Section headings */
+  --text-heading-lg:   28px;   /* Sub-section headings */
+  --text-heading-md:   22px;   /* Card headings, widget titles */
+  --text-heading-sm:   18px;   /* List headings, sidebar titles */
+  --text-body-xl:      18px;   /* Lead paragraphs */
+  --text-body-lg:      16px;   /* Primary body text */
+  --text-body-md:      14px;   /* Secondary body, card descriptions */
+  --text-body-sm:      13px;   /* Captions, metadata */
+  --text-label-lg:     14px;   /* Button labels, nav items */
+  --text-label-md:     13px;   /* Badges, tags, chips */
+  --text-label-sm:     11px;   /* Status labels, mini tags */
+  --text-mono:         13px;   /* Codes, RDSO refs, product IDs */
+
+  /* ─── TYPOGRAPHY: LINE HEIGHTS ───────────────────────────────── */
+  --lh-display-2xl:  1.1;
+  --lh-display-xl:   1.15;
+  --lh-display-lg:   1.2;
+  --lh-heading-xl:   1.25;
+  --lh-heading-lg:   1.3;
+  --lh-heading-md:   1.35;
+  --lh-heading-sm:   1.4;
+  --lh-body-xl:      1.7;
+  --lh-body-lg:      1.7;
+  --lh-body-md:      1.6;
+  --lh-body-sm:      1.5;
+  --lh-label:        1.0;
+  --lh-mono:         1.4;
+
+  /* ─── SPACING (4px base unit) ────────────────────────────────── */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* ─── BORDER RADIUS ─────────────────────────────────────────── */
+  --radius-sm:   2px;
+  --radius-md:   4px;
+  --radius-lg:   6px;
+  --radius-xl:   8px;
+  --radius-2xl:  12px;
+  --radius-full: 9999px;
+
+  /* ─── SHADOWS ────────────────────────────────────────────────── */
+  --shadow-none: none;
+  --shadow-sm:   0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md:   0 4px 12px rgba(0, 0, 0, 0.10);
+  --shadow-lg:   0 8px 24px rgba(0, 0, 0, 0.12);
+  --shadow-xl:   0 16px 40px rgba(0, 0, 0, 0.15);
+  --shadow-navy: 0 4px 16px rgba(10, 22, 40, 0.20);
+  --shadow-gold: 0 0 0 2px #D4920A;
+  --shadow-blue: 0 0 0 2px #1A3A6E;
+
+  /* ─── Z-INDEX ────────────────────────────────────────────────── */
+  --z-base:      1;
+  --z-raised:    10;
+  --z-dropdown:  100;
+  --z-sticky:    200;
+  --z-overlay:   500;
+  --z-modal:     1000;
+  --z-header:    1000;
+  --z-chatbot:   1500;
+  --z-search:    2000;
+  --z-toast:     3000;
+
+  /* ─── ANIMATION / MOTION ────────────────────────────────────── */
+  --duration-instant:  0ms;
+  --duration-fast:     120ms;
+  --duration-standard: 200ms;
+  --duration-enter:    300ms;
+  --duration-complex:  500ms;
+  --easing-default:    cubic-bezier(0.4, 0, 0.2, 1);
+  --easing-enter:      cubic-bezier(0.0, 0, 0.2, 1);
+  --easing-exit:       cubic-bezier(0.4, 0, 1, 1);
+
+  /* ─── LAYOUT ─────────────────────────────────────────────────── */
+  --container-max:    1440px;
+  --content-max:      1280px;
+  --narrow-max:       960px;
+  --form-max:         720px;
+  --gutter-desktop:   32px;
+  --gutter-tablet:    24px;
+  --gutter-mobile:    16px;
+  --header-height:    72px;
+  --header-height-mobile: 60px;
+  --announcement-height: 40px;
+
+  /* ─── SECTION PADDING ───────────────────────────────────────── */
+  --section-py-desktop: 80px;
+  --section-py-tablet:  60px;
+  --section-py-mobile:  40px;
+}

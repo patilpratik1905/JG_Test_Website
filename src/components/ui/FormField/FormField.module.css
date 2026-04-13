@@ -1,0 +1,154 @@
+/* ============================================================
+   FORM FIELD COMPONENTS
+   Source: Jigisha_Group_UIX_Design_System.md Section 3.4
+   ============================================================ */
+
+/* ── Field wrapper ── */
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.fullWidth {
+    grid-column: 1 / -1;
+}
+
+/* ── Label ── */
+.label {
+    font-size: var(--text-label-md);
+    font-weight: 600;
+    color: var(--color-neutral-800);
+    line-height: var(--lh-label);
+}
+
+.required {
+    color: var(--color-error-500);
+}
+
+/* ── Helper / Error text ── */
+.helperMsg {
+    font-size: var(--text-body-sm);
+    color: var(--color-neutral-600);
+    margin: 0;
+    max-width: none;
+}
+
+.errorMsg {
+    font-size: var(--text-body-sm);
+    color: var(--color-error-500);
+    margin: 0;
+    max-width: none;
+}
+
+/* ── Shared input base ── */
+.input,
+.select,
+.textarea {
+    width: 100%;
+    font-family: var(--font-body);
+    font-size: var(--text-body-lg);
+    color: var(--color-neutral-900);
+    background-color: #ffffff;
+    border: 1.5px solid var(--color-neutral-300);
+    border-radius: var(--radius-md);
+    transition:
+        border-color var(--duration-fast) var(--easing-default),
+        box-shadow var(--duration-fast) var(--easing-default);
+    outline: none;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+/* ── Input ── */
+.inputWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input {
+    height: 48px;
+    padding: 0 var(--space-4);
+}
+
+.inputWithIcon {
+    padding-left: 44px;
+}
+
+.iconLeft {
+    position: absolute;
+    left: var(--space-3);
+    display: flex;
+    align-items: center;
+    color: var(--color-neutral-500);
+    pointer-events: none;
+}
+
+/* ── Select ── */
+.selectWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.select {
+    height: 48px;
+    padding: 0 40px 0 var(--space-4);
+    cursor: pointer;
+}
+
+.selectChevron {
+    position: absolute;
+    right: var(--space-3);
+    display: flex;
+    align-items: center;
+    color: var(--color-neutral-500);
+    pointer-events: none;
+}
+
+/* ── Textarea ── */
+.textarea {
+    padding: var(--space-3) var(--space-4);
+    min-height: 120px;
+    resize: vertical;
+    line-height: var(--lh-body-lg);
+}
+
+/* ── States ── */
+.input:hover,
+.select:hover,
+.textarea:hover {
+    border-color: var(--color-neutral-500);
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+    border-color: var(--color-primary-600);
+    box-shadow: 0 0 0 3px rgba(26, 58, 110, 0.15);
+}
+
+.input:disabled,
+.select:disabled,
+.textarea:disabled {
+    background-color: var(--color-neutral-100);
+    color: var(--color-neutral-400);
+    cursor: not-allowed;
+    border-color: var(--color-neutral-200);
+}
+
+.input::placeholder,
+.textarea::placeholder {
+    color: var(--color-neutral-500);
+}
+
+/* Error state */
+.inputError {
+    border-color: var(--color-error-500) !important;
+    box-shadow: none;
+}
+
+.inputError:focus {
+    box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.15) !important;
+}
