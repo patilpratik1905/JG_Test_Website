@@ -18,11 +18,22 @@
 .heroBg {
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(135deg, rgba(10, 22, 40, 0.92) 0%, rgba(10, 22, 40, 0.70) 100%),
-    repeating-linear-gradient(0deg, transparent, transparent 59px, rgba(26, 58, 110, 0.08) 60px),
-    repeating-linear-gradient(90deg, transparent, transparent 59px, rgba(26, 58, 110, 0.08) 60px);
-  background-color: var(--color-primary-900);
+  background-image:
+    linear-gradient(to right, rgba(13, 31, 60, 0.95) 0%, rgba(13, 31, 60, 0.4) 100%),
+    url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2070&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  animation: heroZoom 25s infinite alternate ease-in-out;
+}
+
+@keyframes heroZoom {
+  0% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(1.08);
+  }
 }
 
 .heroInner {
@@ -284,30 +295,69 @@
   background: var(--color-primary-800);
   min-height: 320px;
   display: flex;
-  align-items: flex-end;
+  flex-direction: column;
+  align-items: stretch;
 }
 
-.identityImagePlaceholder {
-  width: 100%;
-  height: 100%;
-  min-height: 320px;
-  background: linear-gradient(135deg, var(--color-primary-800), var(--color-primary-700));
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: var(--text-heading-md);
-  color: var(--color-primary-300);
-  text-align: center;
-  padding: var(--space-8);
+.identityImageMain {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 15%;
+  bottom: 15%;
+  background-image: url('/company.jpg');
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  animation: float 10s ease-in-out infinite;
+}
+
+.identityImageSecondary {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 55%;
+  height: 60%;
+  background-image: url('https://images.pexels.com/photos/162553/keys-workshop-mechanic-tools-162553.jpeg?auto=compress&cs=tinysrgb&w=800');
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--radius-lg);
+  box-shadow: -10px -10px 40px rgba(0, 0, 0, 0.3);
+  border: 4px solid var(--color-primary-900);
+  animation: floatReverse 12s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes floatReverse {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(15px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
 }
 
 .identityBadge {
-  position: absolute;
-  bottom: var(--space-4);
-  left: var(--space-4);
-  right: var(--space-4);
   background: rgba(10, 22, 40, 0.85);
-  backdrop-filter: blur(8px);
   border: 1px solid rgba(212, 146, 10, 0.3);
   border-radius: var(--radius-md);
   padding: var(--space-3) var(--space-4);
@@ -315,9 +365,16 @@
   color: var(--color-accent-300);
   font-weight: 600;
   text-align: center;
+  flex-shrink: 0;
 }
 
-/* ─── Statistics Section ─────────────────────────────────── */
+/* ── subPillName ── */
+.subPillName {
+  font-size: var(--text-body-sm);
+  font-weight: 600;
+  color: inherit;
+}
+
 .statsSection {
   background-color: var(--color-primary-800);
   padding: var(--space-20) 0;
@@ -413,6 +470,7 @@
 .servicesGrid {
   display: grid;
   grid-template-columns: 1fr;
+  grid-auto-rows: minmax(240px, auto);
   gap: var(--space-5);
   margin-bottom: var(--space-10);
 }
@@ -423,32 +481,121 @@
   }
 }
 
-@media (min-width: 1280px) {
+@media (min-width: 1024px) {
   .servicesGrid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 280px);
   }
 }
 
-.serviceCard {
+.serviceBentoBox {
+  position: relative;
   background: #ffffff;
-  border: 1px solid var(--color-neutral-300);
   border-radius: var(--radius-lg);
   padding: var(--space-6);
-  box-shadow: var(--shadow-sm);
-  text-decoration: none;
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
-  transition:
-    box-shadow var(--duration-standard) var(--easing-default),
-    border-color var(--duration-standard) var(--easing-default),
-    transform var(--duration-standard) var(--easing-default);
+  justify-content: flex-end;
+  overflow: hidden;
+  text-decoration: none;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+  z-index: 1;
 }
 
-.serviceCard:hover {
-  box-shadow: var(--shadow-lg);
-  border-color: var(--color-accent-400);
-  transform: translateY(-2px);
+.serviceBentoBox:hover {
+  transform: translateY(-4px) scale(1.01);
+  box-shadow: var(--shadow-xl);
+}
+
+.serviceBentoBox::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: var(--bento-bg);
+  background-size: cover;
+  background-position: center;
+  z-index: -2;
+  opacity: 0.6;
+  transition: opacity 0.8s ease, transform 1.2s ease, filter 0.8s ease;
+  transform: scale(1.1);
+  filter: blur(0px) brightness(0.65) grayscale(50%);
+}
+
+/* Hover effects for images */
+.serviceBentoBox:hover::before {
+  opacity: 1;
+  transform: scale(1);
+  filter: blur(0px) brightness(0.85) grayscale(0%);
+}
+
+.serviceBentoBox:hover::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.1) 100%);
+  z-index: -1;
+  opacity: 0;
+  animation: fadeIn 0.4s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Dynamic Layout Spans for Bento */
+@media (min-width: 1024px) {
+  .serviceBentoBox:nth-child(1) {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  /* Railways */
+  .serviceBentoBox:nth-child(2) {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+
+  /* Metro */
+  .serviceBentoBox:nth-child(3) {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+
+  /* Industrial */
+  .serviceBentoBox:nth-child(4) {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+
+  /* ICBMRO */
+  .serviceBentoBox:nth-child(5) {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+
+  /* EPC */
+  .serviceBentoBox:nth-child(6) {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+
+  /* AMC */
+}
+
+.serviceBentoBox:hover .serviceHeading,
+.serviceBentoBox:hover .serviceBody,
+.serviceBentoBox:hover .serviceEyebrow,
+.serviceBentoBox:hover .serviceLearnMore {
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.serviceBentoBox:hover .serviceIconZone {
+  background: var(--color-accent-500);
+  color: var(--color-primary-900);
 }
 
 .serviceIconZone {
@@ -549,25 +696,52 @@
   flex-direction: column;
   justify-content: flex-end;
   border-top: 4px solid var(--color-primary-600);
-  transition:
-    border-top-color var(--duration-standard) var(--easing-default),
-    box-shadow var(--duration-standard) var(--easing-default);
+  transition: border-top-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.industryTile::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: var(--industry-bg);
+  background-size: cover;
+  background-position: center;
+  filter: grayscale(100%) brightness(0.6);
+  transition: filter 0.5s ease, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 1;
+}
+
+.industryTile:hover::before {
+  filter: grayscale(0%) brightness(0.85);
+  transform: scale(1.08);
 }
 
 .industryTile:hover {
   border-top-color: var(--color-accent-400);
-  box-shadow: var(--shadow-lg);
+  box-shadow: var(--shadow-xl);
 }
 
 .industryTileContent {
   padding: var(--space-4);
   background: linear-gradient(to top, rgba(10, 22, 40, 0.90) 0%, transparent 100%);
+  position: relative;
+  z-index: 3;
+  transition: transform 0.4s ease;
+}
+
+.industryTile:hover .industryTileContent {
+  transform: translateY(-8px);
 }
 
 .industryTileLabel {
   font-size: var(--text-heading-sm);
   font-weight: 700;
   color: #ffffff;
+  transition: color 0.4s ease;
+}
+
+.industryTile:hover .industryTileLabel {
+  color: var(--color-accent-300);
 }
 
 /* ─── Group Strip ────────────────────────────────────────── */
@@ -589,34 +763,35 @@
   }
 }
 
-.logoStrip {
+.groupCompanyGridCluster {
   display: flex;
-  gap: var(--space-5);
-  overflow-x: auto;
-  padding: var(--space-6) 0;
-  margin-bottom: var(--space-8);
-  scrollbar-width: none;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  justify-content: center;
+  margin-bottom: var(--space-10);
+  max-width: 900px;
+  margin-inline: auto;
 }
 
-.logoStrip::-webkit-scrollbar {
-  display: none;
-}
-
-.subsidiaryLogoItem {
-  flex-shrink: 0;
-  padding: var(--space-3) var(--space-4);
-  border: 1px solid var(--color-neutral-200);
-  border-radius: var(--radius-md);
-  background: var(--color-neutral-050);
-  font-size: var(--text-label-sm);
+.subsidiaryPill {
+  background: #ffffff;
+  border: 1px solid var(--color-neutral-300);
+  padding: var(--space-2) var(--space-4);
+  border-radius: 40px;
+  color: var(--color-primary-900);
+  text-decoration: none;
   font-weight: 600;
-  color: var(--color-neutral-500);
-  white-space: nowrap;
-  transition: border-color var(--duration-standard) var(--easing-default);
+  font-size: var(--text-body-sm);
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-sm);
 }
 
-.subsidiaryLogoItem:hover {
-  border-color: var(--color-accent-400);
+.subsidiaryPill:hover {
+  background: var(--color-primary-900);
+  color: var(--color-accent-400);
+  border-color: var(--color-primary-900);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
 }
 
 .groupHeading {

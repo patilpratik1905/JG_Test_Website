@@ -24,6 +24,8 @@ html {
   font-size: 16px;
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+  /* Prevent horizontal scroll at viewport level */
 }
 
 body {
@@ -34,7 +36,8 @@ body {
   background-color: #ffffff;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
+  /* NOTE: overflow-x must NOT be set on body — it breaks position:sticky
+     and position:fixed by creating a new scroll container */
 }
 
 /* --- Typography Base --------------------------------------- */

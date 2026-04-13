@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import IndustrialEcosystemHub from '@/components/home/IndustrialEcosystemHub';
 import {
   Train,
   Subway,
@@ -20,6 +21,7 @@ import styles from './page.module.css';
 import subsidiariesData from '@/lib/data/subsidiaries.json';
 import QuickEnquiryForm from '@/components/sections/QuickEnquiryForm';
 import Card from '@/components/ui/Card';
+import AnimatedCounter from '@/components/ui/AnimatedCounter';
 
 export const metadata: Metadata = {
   title: 'Jigisha Group — India\'s Largest Industrial Supermarket | The Industrial Universe',
@@ -35,12 +37,12 @@ export const metadata: Metadata = {
 
 /* ─── Data ─── */
 const statsData = [
-  { num: '19', label: 'Group Companies', suffix: '+' },
-  { num: '3', label: 'Million+ Products', suffix: 'M+' },
-  { num: '7,500', label: 'Approved Vendors', suffix: '+' },
-  { num: '28', label: 'Digital Properties', suffix: '+' },
-  { num: '200', label: 'Specialised Warehouses', suffix: '+' },
-  { num: '5', label: 'Regional Hub Network', suffix: '' },
+  { num: 19, label: 'Group Companies', suffix: '+' },
+  { num: 3, label: 'Million+ Products', suffix: 'M+' },
+  { num: 7500, label: 'Approved Vendors', suffix: '+' },
+  { num: 28, label: 'Digital Properties', suffix: '+' },
+  { num: 200, label: 'Specialised Warehouses', suffix: '+' },
+  { num: 5, label: 'Regional Hub Network', suffix: '' },
 ];
 
 const servicesData = [
@@ -50,6 +52,7 @@ const servicesData = [
     heading: 'Services for Indian Railways',
     body: 'Complete railway infrastructure solutions including ICBMRO for coaches, wagons & locos, OHE SITC, KAWACH, S&T, Gati Shakti smart systems, and PMU support.',
     Icon: Train,
+    image: '/railway.jpg',
   },
   {
     href: '/services/metro',
@@ -57,6 +60,7 @@ const servicesData = [
     heading: 'Metro Rail Services',
     body: 'End-to-end metro rail service suite — rolling stock ICBMRO, E&M systems, fare collection, AFC, CBTC, and station electrification.',
     Icon: Subway,
+    image: '/metro.jpg',
   },
   {
     href: '/services/industrial',
@@ -64,6 +68,7 @@ const servicesData = [
     heading: 'Industrial Services',
     body: 'CNC machining, precision fabrication, MRO, industrial automation, and manufacturing support for OEMs, EPCs, and MSMEs.',
     Icon: Factory,
+    image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800&auto=format&fit=crop',
   },
   {
     href: '/services/icbmro',
@@ -71,6 +76,7 @@ const servicesData = [
     heading: 'ICBMRO Operations',
     body: 'Inspection, Condition-Based Monitoring, Repair & Overhaul — reducing unplanned downtime for critical industrial assets.',
     Icon: Wrench,
+    image: 'https://images.pexels.com/photos/162553/keys-workshop-mechanic-tools-162553.jpeg?auto=compress&cs=tinysrgb&w=800',
   },
   {
     href: '/services/epc',
@@ -78,6 +84,7 @@ const servicesData = [
     heading: 'EPC Projects',
     body: 'Full Engineering, Procurement & Construction for railway stations, metro depots, industrial plants, and commercial building projects.',
     Icon: BuildingOffice,
+    image: '/epc.jpg',
   },
   {
     href: '/services/amc',
@@ -85,22 +92,23 @@ const servicesData = [
     heading: 'AMC Contracts',
     body: 'Annual Maintenance Contracts for continuous, uninterrupted performance of railway, metro, and industrial plant operations.',
     Icon: ShieldCheck,
+    image: 'https://images.pexels.com/photos/1238864/pexels-photo-1238864.jpeg?auto=compress&cs=tinysrgb&w=800',
   },
 ];
 
 const industriesData = [
-  { label: 'Railways', href: '/industries/railways', color: 'var(--color-cat-railway)' },
-  { label: 'Metro Rail', href: '/industries/metro-rail', color: 'var(--color-cat-railway)' },
-  { label: 'Aerospace & Defence', href: '/industries/aerospace-defence', color: 'var(--color-cat-defence)' },
-  { label: 'Energy', href: '/industries/energy', color: 'var(--color-cat-energy)' },
-  { label: 'Healthcare', href: '/industries/healthcare', color: 'var(--color-cat-healthcare)' },
-  { label: 'Agriculture', href: '/industries/agriculture', color: 'var(--color-cat-agro)' },
-  { label: 'Construction', href: '/industries/construction', color: 'var(--color-cat-engineering)' },
-  { label: 'Manufacturing', href: '/industries/manufacturing', color: 'var(--color-cat-technology)' },
-  { label: 'Logistics', href: '/industries/logistics', color: 'var(--color-cat-logistics)' },
-  { label: 'Infotech', href: '/industries/infotech', color: 'var(--color-cat-technology)' },
-  { label: 'Green Energy', href: '/industries/green-energy', color: 'var(--color-cat-energy)' },
-  { label: 'Others', href: '/industries/others', color: 'var(--color-cat-railway)' },
+  { label: 'Railways', href: '/industries/railways', color: 'var(--color-cat-railway)', image: '/railway.jpg' },
+  { label: 'Metro Rail', href: '/industries/metro-rail', color: 'var(--color-cat-railway)', image: '/metro.jpg' },
+  { label: 'Aerospace & Defence', href: '/industries/aerospace-defence', color: 'var(--color-cat-defence)', image: 'https://images.pexels.com/photos/319409/pexels-photo-319409.jpeg?auto=compress&cs=tinysrgb&w=800' },
+  { label: 'Energy', href: '/industries/energy', color: 'var(--color-cat-energy)', image: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=800&auto=format&fit=crop' },
+  { label: 'Healthcare', href: '/industries/healthcare', color: 'var(--color-cat-healthcare)', image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=800&auto=format&fit=crop' },
+  { label: 'Agriculture', href: '/industries/agriculture', color: 'var(--color-cat-agro)', image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=800&auto=format&fit=crop' },
+  { label: 'Construction', href: '/industries/construction', color: 'var(--color-cat-engineering)', image: 'https://images.pexels.com/photos/159358/construction-site-build-construction-work-159358.jpeg?auto=compress&cs=tinysrgb&w=800' },
+  { label: 'Manufacturing', href: '/industries/manufacturing', color: 'var(--color-cat-technology)', image: 'https://images.unsplash.com/photo-1565514020179-026b92b84bb6?q=80&w=800&auto=format&fit=crop' },
+  { label: 'Logistics', href: '/industries/logistics', color: 'var(--color-cat-logistics)', image: 'https://images.pexels.com/photos/1095814/pexels-photo-1095814.jpeg?auto=compress&cs=tinysrgb&w=800' },
+  { label: 'Infotech', href: '/industries/infotech', color: 'var(--color-cat-technology)', image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=800&auto=format&fit=crop' },
+  { label: 'Green Energy', href: '/industries/green-energy', color: 'var(--color-cat-energy)', image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=800&auto=format&fit=crop' },
+  { label: 'Others', href: '/industries/others', color: 'var(--color-cat-railway)', image: 'https://images.unsplash.com/photo-1496247749665-49cf5b1022e9?q=80&w=800&auto=format&fit=crop' },
 ];
 
 const newsData = [
@@ -109,18 +117,21 @@ const newsData = [
     headline: 'Jigisha Railtech Commences KAWACH System Deliveries to Indian Railways',
     date: 'April 2026',
     href: '/media/news/railtech-kawach-delivery',
+    image: '/railway_news.jpg',
   },
   {
     category: 'Group News',
     headline: 'Jigisha Group Expands Operations to 5 New States, Strengthens Regional Hub Network',
     date: 'April 2026',
     href: '/media/news/regional-expansion',
+    image: 'https://images.pexels.com/photos/159358/construction-site-build-construction-work-159358.jpeg?auto=compress&cs=tinysrgb&w=800',
   },
   {
     category: 'Industry',
     headline: 'In-News: Industrial Procurement Digitisation — The Jigisha Infotech Story',
     date: 'March 2026',
     href: '/media/news/infotech-digitisation',
+    image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=800&auto=format&fit=crop',
   },
 ];
 
@@ -342,9 +353,18 @@ export default function HomePage() {
           </div>
 
           <div className={styles.identityImageBlock} aria-hidden="true">
-            <div className={styles.identityImagePlaceholder}>
-              🏭 Industrial Universe
-            </div>
+            <img
+              src="/company.jpg"
+              alt="Jigisha Group — Industrial Operations"
+              style={{
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                objectPosition: 'center',
+                borderRadius: 'var(--radius-lg)',
+                display: 'block',
+              }}
+            />
             <div className={styles.identityBadge}>
               Bhopal · Ahmedabad · Pan-India Operations · 5 Regional Hubs
             </div>
@@ -381,8 +401,7 @@ export default function HomePage() {
             {statsData.map((stat) => (
               <div key={stat.label} className={styles.statCard}>
                 <dt className={styles.statNum}>
-                  {stat.num}
-                  {stat.suffix}
+                  <AnimatedCounter end={stat.num} suffix={stat.suffix} />
                 </dt>
                 <div className={styles.statDivider} aria-hidden="true" />
                 <dd className={styles.statLabel}>{stat.label}</dd>
@@ -438,16 +457,24 @@ export default function HomePage() {
             {servicesData.map((service) => {
               const Icon = service.Icon;
               return (
-                <Card
+                <Link
                   key={service.href}
-                  variant="standard"
                   href={service.href}
-                  eyebrow={service.eyebrow}
-                  heading={service.heading}
-                  body={service.body}
-                  icon={<Icon size={28} weight="duotone" />}
-                  cta="Learn More"
-                />
+                  className={styles.serviceBentoBox}
+                  style={{ '--bento-bg': `url(${service.image})` } as React.CSSProperties}
+                >
+                  <div className={styles.serviceIconZone} style={{ marginBottom: 'auto' }}>
+                    <Icon size={28} weight="duotone" />
+                  </div>
+                  <div style={{ marginTop: 'var(--space-6)', display: 'flex', flexDirection: 'column', gap: 'var(--space-2)', position: 'relative', zIndex: 2 }}>
+                    <p className={styles.serviceEyebrow}>{service.eyebrow}</p>
+                    <h3 className={styles.serviceHeading}>{service.heading}</h3>
+                    <p className={styles.serviceBody}>{service.body}</p>
+                    <div style={{ marginTop: 'var(--space-2)' }}>
+                      <span className={styles.serviceLearnMore}>Learn More →</span>
+                    </div>
+                  </div>
+                </Link>
               );
             })}
           </div>
@@ -511,12 +538,13 @@ export default function HomePage() {
                 key={industry.href}
                 href={industry.href}
                 className={styles.industryTile}
-                style={{ borderTopColor: industry.color }}
+                style={{ borderTopColor: industry.color, '--industry-bg': `url(${industry.image})` } as React.CSSProperties}
               >
                 <div
                   style={{
                     position: 'absolute',
                     inset: 0,
+                    zIndex: 2,
                     background: `linear-gradient(135deg, ${industry.color}66 0%, transparent 100%)`,
                   }}
                   aria-hidden="true"
@@ -566,18 +594,7 @@ export default function HomePage() {
             19 specialised companies. One integrated industrial ecosystem.
           </p>
 
-          <div className={styles.logoStrip} aria-label="Jigisha Group subsidiaries">
-            {subsidiariesData.map((sub) => (
-              <Link
-                key={sub.id}
-                href={`/group/subsidiaries/${sub.slug}`}
-                className={styles.subsidiaryLogoItem}
-                title={sub.name}
-              >
-                {sub.name.replace('Jigisha ', '').replace(' Pvt Ltd', '')}
-              </Link>
-            ))}
-          </div>
+          <IndustrialEcosystemHub nodes={subsidiariesData.slice(0, 10)} />
 
           <Link
             href="/group/subsidiaries"
@@ -785,8 +802,8 @@ export default function HomePage() {
           <div className={styles.newsGrid}>
             {newsData.map((article) => (
               <Link key={article.href} href={article.href} className={styles.newsCard}>
-                <div className={styles.newsCardImage} aria-hidden="true">
-                  📰 In-News
+                <div className={styles.newsCardImageFrame}>
+                  <div className={styles.newsCardImage} style={{ backgroundImage: `url(${article.image})` }} aria-hidden="true" />
                 </div>
                 <div className={styles.newsCardBody}>
                   <p className={styles.newsCategory}>{article.category}</p>

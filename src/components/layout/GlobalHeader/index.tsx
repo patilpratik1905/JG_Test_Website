@@ -26,10 +26,15 @@ interface DropdownItem {
 }
 
 /* ─── Announcement Bar ─── */
-function AnnouncementBar() {
+function AnnouncementBar({ onDismiss }: { onDismiss: () => void }) {
     const [visible, setVisible] = useState(true);
 
     if (!visible) return null;
+
+    const handleClose = () => {
+        setVisible(false);
+        onDismiss();
+    };
 
     return (
         <div className={styles.announcementBar} role="banner" aria-label="Announcement">
@@ -39,7 +44,7 @@ function AnnouncementBar() {
             </p>
             <button
                 className={styles.announcementClose}
-                onClick={() => setVisible(false)}
+                onClick={handleClose}
                 aria-label="Close announcement"
             >
                 <X size={16} weight="bold" />
@@ -265,21 +270,22 @@ export default function GlobalHeader() {
     const activeNavItem = navItems.find((item) => item.id === activeMenu);
 
     // Calculate mega menu top position dynamically
+    const updateMegaMenuTop = useCallback(() => {
+        const announcementBar = document.querySelector('[role="banner"][aria-label="Announcement"]');
+        const header = document.querySelector('header[role="banner"]');
+        if (header) {
+            const announcementHeight = announcementBar ? announcementBar.getBoundingClientRect().height : 0;
+            const headerHeight = header.getBoundingClientRect().height;
+            const totalTop = announcementHeight + headerHeight;
+            document.documentElement.style.setProperty('--mega-menu-top', `${totalTop}px`);
+        }
+    }, []);
+
     React.useEffect(() => {
-        const updateMegaMenuTop = () => {
-            const announcementBar = document.querySelector('[role="banner"][aria-label="Announcement"]');
-            const header = document.querySelector('header[role="banner"]');
-            if (header) {
-                const announcementHeight = announcementBar ? announcementBar.getBoundingClientRect().height : 0;
-                const headerHeight = header.getBoundingClientRect().height;
-                const totalTop = announcementHeight + headerHeight;
-                document.documentElement.style.setProperty('--mega-menu-top', `${totalTop}px`);
-            }
-        };
         updateMegaMenuTop();
         window.addEventListener('resize', updateMegaMenuTop);
         return () => window.removeEventListener('resize', updateMegaMenuTop);
-    }, []);
+    }, [updateMegaMenuTop]);
 
     return (
         <>
@@ -335,6 +341,7 @@ export default function GlobalHeader() {
                                             className={styles.navLink}
                                             aria-haspopup="true"
                                             aria-expanded={activeMenu === item.id}
+                                            onClick={() => setActiveMenu(prev => prev === item.id ? null : item.id)}
                                             onKeyDown={(e) => handleMenuKeyDown(e, item.id)}
                                         >
                                             {item.label}
