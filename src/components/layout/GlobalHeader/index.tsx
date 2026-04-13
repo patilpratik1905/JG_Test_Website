@@ -26,14 +26,14 @@ interface DropdownItem {
 }
 
 /* ─── Announcement Bar ─── */
-function AnnouncementBar({ onDismiss }: { onDismiss: () => void }) {
+function AnnouncementBar({ onDismiss }: { onDismiss?: () => void }) {
     const [visible, setVisible] = useState(true);
 
     if (!visible) return null;
 
     const handleClose = () => {
         setVisible(false);
-        onDismiss();
+        onDismiss?.();
     };
 
     return (
