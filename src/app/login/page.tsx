@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowRight, StorefrontSimple, ShoppingCart } from '@phosphor-icons/react/dist/ssr';
+import { ArrowRight, Storefront, ShoppingCart } from '@phosphor-icons/react/dist/ssr';
 
 export const metadata: Metadata = {
     title: 'Login | Jigisha Group',
@@ -33,7 +33,7 @@ export default function LoginPage() {
                         onMouseLeave={e => { (e.currentTarget as HTMLElement).style.borderColor = 'var(--color-neutral-200)'; (e.currentTarget as HTMLElement).style.boxShadow = 'var(--shadow-sm)'; }}
                     >
                         <div style={{ width: 56, height: 56, borderRadius: 'var(--radius-lg)', background: 'var(--color-primary-050)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--color-primary-600)', flexShrink: 0 }}>
-                            <StorefrontSimple size={28} weight="duotone" />
+                            <Storefront size={28} weight="duotone" />
                         </div>
                         <div style={{ flex: 1 }}>
                             <div style={{ fontSize: 'var(--text-heading-sm)', fontWeight: 700, color: 'var(--color-neutral-900)', marginBottom: 'var(--space-1)' }}>Vendor Login</div>
