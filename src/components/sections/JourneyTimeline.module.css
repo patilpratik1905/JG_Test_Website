@@ -1,0 +1,422 @@
+/* ============================================================
+   JOURNEY TIMELINE — Lens Effect / Glassmorphism
+   ============================================================ */
+
+.wrapper {
+    padding: var(--space-8) 0 var(--space-6);
+}
+
+/* ══════════════════════════════════════════
+   DESKTOP — horizontal scroll shell
+══════════════════════════════════════════ */
+.scrollArea {
+    overflow-x: auto;
+    overflow-y: visible;
+    padding-bottom: var(--space-8);
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.15) transparent;
+    -webkit-overflow-scrolling: touch;
+}
+
+.scrollArea::-webkit-scrollbar {
+    height: 3px;
+}
+
+.scrollArea::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.scrollArea::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: var(--radius-full);
+}
+
+/* Track: positions the line + cards */
+.track {
+    position: relative;
+    min-width: max(100%, calc(7 * 148px + 6 * 12px));
+    padding: 0 var(--space-6);
+}
+
+/* ── Timeline line ── */
+.lineTrack {
+    position: absolute;
+    bottom: calc(var(--space-8) + 7px);
+    /* aligns with node dots */
+    left: var(--space-6);
+    right: var(--space-6);
+    height: 2px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: var(--radius-full);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.lineFill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--color-primary-400) 0%, var(--color-accent-400) 100%);
+    border-radius: var(--radius-full);
+    transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+    width: 0%;
+    box-shadow: 0 0 8px rgba(212, 146, 10, 0.40);
+}
+
+/* ── Cards row ── */
+.cardsRow {
+    display: flex;
+    gap: var(--space-3);
+    align-items: flex-end;
+    position: relative;
+    z-index: 1;
+    padding-bottom: var(--space-8);
+    /* room for node dots */
+}
+
+/* ══════════════════════════════════════════
+   CARD — glassmorphism base (idle)
+══════════════════════════════════════════ */
+.card {
+    flex: 1;
+    min-width: 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: var(--space-6) var(--space-4) var(--space-5);
+    border-radius: var(--radius-2xl);
+    cursor: default;
+    overflow: visible;
+
+    /* glassmorphism */
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.08),
+        inset 0 -2px 8px rgba(0, 0, 0, 0.12),
+        0 2px 12px rgba(0, 0, 0, 0.15);
+
+    /* idle dim */
+    opacity: 0.78;
+
+    /* entrance */
+    transform: translateY(16px);
+
+    /* perspective for translateZ */
+    perspective: 600px;
+
+    transition:
+        opacity 0.36s ease,
+        transform 0.36s ease,
+        box-shadow 0.36s ease,
+        border-color 0.36s ease,
+        background 0.36s ease;
+}
+
+.card:focus-visible {
+    outline: 2px solid var(--color-accent-400);
+    outline-offset: 3px;
+}
+
+/* ── Entrance ── */
+.cardVisible {
+    opacity: 0.78;
+    transform: translateY(0);
+}
+
+/* ── Lens / active state ── */
+.cardActive {
+    opacity: 1;
+    transform: translateY(-6px) translateZ(20px);
+    background: rgba(255, 255, 255, 0.11);
+    /* white-to-gold gradient border via box-shadow layering */
+    border-color: transparent;
+    box-shadow:
+        /* gold glow outer ring */
+        0 0 0 1px rgba(212, 146, 10, 0.55),
+        0 0 20px rgba(212, 146, 10, 0.22),
+        /* warm lift shadow */
+        0 12px 36px rgba(0, 0, 0, 0.28),
+        /* inner highlight */
+        inset 0 1px 0 rgba(255, 255, 255, 0.18),
+        inset 0 -2px 8px rgba(0, 0, 0, 0.08);
+    /* pseudo-gradient border via outline trick */
+    outline: 1px solid rgba(255, 255, 255, 0.22);
+    outline-offset: -1px;
+}
+
+/* ══════════════════════════════════════════
+   NODE DOT
+══════════════════════════════════════════ */
+.nodeDot {
+    position: absolute;
+    bottom: calc(-1 * var(--space-8) - 1px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.25);
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    z-index: 2;
+    transition:
+        width 0.32s cubic-bezier(0.34, 1.56, 0.64, 1),
+        height 0.32s cubic-bezier(0.34, 1.56, 0.64, 1),
+        background 0.28s ease,
+        border-color 0.28s ease,
+        box-shadow 0.28s ease,
+        transform 0.32s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Lens glow on active */
+.nodeDotActive {
+    width: 20px;
+    height: 20px;
+    background: var(--color-accent-400);
+    border-color: var(--color-accent-300);
+    transform: translateX(-50%);
+    box-shadow:
+        0 0 0 5px rgba(212, 146, 10, 0.20),
+        0 0 16px rgba(212, 146, 10, 0.55),
+        0 0 32px rgba(212, 146, 10, 0.20);
+}
+
+/* ══════════════════════════════════════════
+   ICON
+══════════════════════════════════════════ */
+.iconWrap {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-xl);
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--space-3);
+    flex-shrink: 0;
+    /* parallax + wobble handled via inline style + keyframe */
+    transition:
+        background 0.28s ease,
+        color 0.28s ease,
+        border-color 0.28s ease,
+        box-shadow 0.28s ease;
+    will-change: transform;
+}
+
+.iconActive {
+    background: var(--color-accent-500);
+    border-color: var(--color-accent-400);
+    color: var(--color-primary-900);
+    box-shadow: 0 4px 14px rgba(212, 146, 10, 0.40);
+    animation: iconWobble 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes iconWobble {
+    0% {
+        transform: scale(1) rotate(0deg);
+    }
+
+    30% {
+        transform: scale(1.18) rotate(-6deg);
+    }
+
+    60% {
+        transform: scale(1.10) rotate(4deg);
+    }
+
+    100% {
+        transform: scale(1.12) rotate(0deg);
+    }
+}
+
+/* ══════════════════════════════════════════
+   YEAR
+══════════════════════════════════════════ */
+.year {
+    display: block;
+    font-size: var(--text-heading-sm);
+    font-weight: 800;
+    color: var(--color-accent-400);
+    line-height: 1;
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+    margin-bottom: var(--space-2);
+    will-change: transform;
+    transition: transform 0.12s ease;
+}
+
+/* ══════════════════════════════════════════
+   TITLE
+══════════════════════════════════════════ */
+.title {
+    font-size: var(--text-body-md);
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.3;
+    margin-bottom: 0;
+    /* reserve space so desc reveal doesn't shift layout */
+}
+
+/* ══════════════════════════════════════════
+   DESCRIPTION — opacity-only reveal (no layout shift)
+══════════════════════════════════════════ */
+.desc {
+    font-size: var(--text-body-sm);
+    color: rgba(255, 255, 255, 0.72);
+    line-height: 1.65;
+    max-width: 22ch;
+    margin: var(--space-3) auto 0;
+
+    /* reserve full height so cards don't resize */
+    visibility: hidden;
+    opacity: 0.08;
+    transform: translateY(5px);
+
+    transition:
+        opacity 0.30s ease 0.06s,
+        transform 0.30s ease 0.06s,
+        visibility 0s linear 0.36s;
+    /* delay hide until after fade */
+}
+
+.descVisible {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+    transition:
+        opacity 0.30s ease 0.06s,
+        transform 0.30s ease 0.06s,
+        visibility 0s linear 0s;
+}
+
+/* ══════════════════════════════════════════
+   MOBILE — vertical layout (separate DOM)
+══════════════════════════════════════════ */
+.mobileList {
+    display: none;
+}
+
+@media (max-width: 767px) {
+    .scrollArea {
+        display: none;
+    }
+
+    .mobileList {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        padding-left: var(--space-10);
+        gap: 0;
+    }
+
+    /* Vertical line */
+    .mobileList::before {
+        content: '';
+        position: absolute;
+        left: 19px;
+        top: 8px;
+        bottom: 8px;
+        width: 2px;
+        background: linear-gradient(180deg,
+                var(--color-primary-400) 0%,
+                var(--color-accent-400) 100%);
+        border-radius: var(--radius-full);
+        opacity: 0.40;
+    }
+
+    .mobileItem {
+        display: flex;
+        align-items: flex-start;
+        gap: var(--space-4);
+        padding: var(--space-4) 0;
+        opacity: 0;
+        transform: translateX(-10px);
+        transition:
+            opacity 0.32s ease-out,
+            transform 0.32s ease-out;
+    }
+
+    .mobileItemVisible {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    .mobileNode {
+        position: absolute;
+        left: 12px;
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        background: #ffffff;
+        border: 2px solid var(--color-accent-400);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        margin-top: var(--space-3);
+        box-shadow: 0 0 0 3px rgba(212, 146, 10, 0.15);
+    }
+
+    .mobileNodeInner {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--color-accent-500);
+    }
+
+    .mobileCard {
+        background: #ffffff;
+        border: 1px solid var(--color-neutral-200);
+        border-radius: var(--radius-xl);
+        padding: var(--space-4) var(--space-5);
+        box-shadow: var(--shadow-sm);
+        flex: 1;
+    }
+
+    .mobileCardTop {
+        display: flex;
+        align-items: center;
+        gap: var(--space-3);
+        margin-bottom: var(--space-2);
+    }
+
+    .mobileIconWrap {
+        width: 32px;
+        height: 32px;
+        border-radius: var(--radius-md);
+        background: var(--color-primary-050);
+        border: 1px solid var(--color-primary-100);
+        color: var(--color-primary-600);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+
+    .mobileYear {
+        font-size: var(--text-heading-sm);
+        font-weight: 800;
+        color: var(--color-accent-500);
+        font-family: var(--font-display);
+        line-height: 1;
+    }
+
+    .mobileTitle {
+        font-size: var(--text-body-md);
+        font-weight: 700;
+        color: var(--color-primary-800);
+        line-height: 1.3;
+        margin-bottom: var(--space-2);
+    }
+
+    .mobileDesc {
+        font-size: var(--text-body-sm);
+        color: var(--color-neutral-700);
+        line-height: 1.6;
+        max-width: none;
+    }
+}

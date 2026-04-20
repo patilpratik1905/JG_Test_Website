@@ -10,22 +10,9 @@
     {
       "id": "about",
       "label": "ABOUT US",
-      "type": "dropdown",
+      "type": "link",
       "href": "/about",
-      "dropdown": [
-        { "label": "Our Group", "href": "/about/our-group", "description": "Full conglomerate overview" },
-        { "label": "Our Vision & Mission", "href": "/about/vision-mission", "description": "Vision, mission, operating promise" },
-        { "label": "Our Way", "href": "/about/our-way", "description": "Operating model, design-to-value philosophy" },
-        { "label": "Leadership", "href": "/about/leadership", "description": "Chairman & 3 Founder Directors profiles" },
-        { "label": "Our Clients", "href": "/about/our-clients", "description": "Government, PSUs, OEMs, EPCs, MSMEs" },
-        { "label": "Our Values", "href": "/about/our-values", "description": "Honesty, Pride, Honour" },
-        { "label": "Core Benefits", "href": "/about/core-benefits", "description": "Value proposition for each buyer segment" },
-        { "label": "Our Strategy", "href": "/about/strategy", "description": "KPI governance, risk, partner ecosystem" },
-        { "label": "Infrastructure", "href": "/about/infrastructure", "description": "HQ, plants, regional hubs, workshop network" },
-        { "label": "Policies", "href": "/about/policies", "description": "Quality, EHS, HR, and compliance policies" },
-        { "label": "Corporate Philosophy", "href": "/about/philosophy", "description": "Nation-building mission and cultural identity" },
-        { "label": "CSR", "href": "/about/csr", "description": "Community and national development initiatives" }
-      ]
+      "dropdown": null
     },
     {
       "id": "group",
@@ -33,12 +20,36 @@
       "type": "dropdown",
       "href": "/group",
       "dropdown": [
-        { "label": "Group Overview", "href": "/group/overview", "description": "Holding structure, apex company role" },
-        { "label": "All 19 Subsidiaries", "href": "/group/subsidiaries", "description": "Interactive universe map with all 19 cards" },
-        { "label": "Group Structure", "href": "/group/structure", "description": "Org chart and ownership hierarchy" },
-        { "label": "Joint Ventures", "href": "/group/joint-ventures", "description": "Strategic JV and OEM collaboration list" },
-        { "label": "Global Partners", "href": "/group/global-partners", "description": "International partner ecosystem" },
-        { "label": "IT Infrastructure", "href": "/group/it-infrastructure", "description": "28+ domain map with status indicators" }
+        {
+          "label": "Group Overview",
+          "href": "/group/overview",
+          "description": "Holding structure, apex company role"
+        },
+        {
+          "label": "All 19 Subsidiaries",
+          "href": "/group/subsidiaries",
+          "description": "Interactive universe map with all 19 cards"
+        },
+        {
+          "label": "Group Structure",
+          "href": "/group/structure",
+          "description": "Org chart and ownership hierarchy"
+        },
+        {
+          "label": "Joint Ventures",
+          "href": "/group/joint-ventures",
+          "description": "Strategic JV and OEM collaboration list"
+        },
+        {
+          "label": "Global Partners",
+          "href": "/group/global-partners",
+          "description": "International partner ecosystem"
+        },
+        {
+          "label": "IT Infrastructure",
+          "href": "/group/it-infrastructure",
+          "description": "28+ domain map with status indicators"
+        }
       ]
     },
     {
@@ -47,15 +58,51 @@
       "type": "dropdown",
       "href": "/services",
       "dropdown": [
-        { "label": "Services for Indian Railways", "href": "/services/railways", "description": "Full 7-domain railway service catalogue" },
-        { "label": "Services for Metro Rail", "href": "/services/metro", "description": "Metro-specific service suite" },
-        { "label": "Industrial Services", "href": "/services/industrial", "description": "CNC, fabrication, MRO, automation" },
-        { "label": "Commercial Services", "href": "/services/commercial", "description": "FM, fit-outs, IT infra, campus management" },
-        { "label": "ICBMRO", "href": "/services/icbmro", "description": "Inspection, Condition-Based Monitoring, Repair & Overhaul" },
-        { "label": "BMRO", "href": "/services/bmro", "description": "Breakdown Maintenance, Repair & Overhaul" },
-        { "label": "AMC Contracts", "href": "/services/amc", "description": "Annual Maintenance Contract services" },
-        { "label": "SITC Contracts", "href": "/services/sitc", "description": "Supply, Installation, Testing & Commissioning" },
-        { "label": "EPC Projects", "href": "/services/epc", "description": "Engineering, Procurement, Construction" }
+        {
+          "label": "Services for Indian Railways",
+          "href": "/services/railways",
+          "description": "Full 7-domain railway service catalogue"
+        },
+        {
+          "label": "Services for Metro Rail",
+          "href": "/services/metro",
+          "description": "Metro-specific service suite"
+        },
+        {
+          "label": "Industrial Services",
+          "href": "/services/industrial",
+          "description": "CNC, fabrication, MRO, automation"
+        },
+        {
+          "label": "Commercial Services",
+          "href": "/services/commercial",
+          "description": "FM, fit-outs, IT infra, campus management"
+        },
+        {
+          "label": "ICBMRO",
+          "href": "/services/icbmro",
+          "description": "Inspection, Condition-Based Monitoring, Repair & Overhaul"
+        },
+        {
+          "label": "BMRO",
+          "href": "/services/bmro",
+          "description": "Breakdown Maintenance, Repair & Overhaul"
+        },
+        {
+          "label": "AMC Contracts",
+          "href": "/services/amc",
+          "description": "Annual Maintenance Contract services"
+        },
+        {
+          "label": "SITC Contracts",
+          "href": "/services/sitc",
+          "description": "Supply, Installation, Testing & Commissioning"
+        },
+        {
+          "label": "EPC Projects",
+          "href": "/services/epc",
+          "description": "Engineering, Procurement, Construction"
+        }
       ]
     },
     {
@@ -64,13 +111,41 @@
       "type": "dropdown",
       "href": "/products",
       "dropdown": [
-        { "label": "Industrial Supermarket", "href": "/products", "description": "3M+ product browse — default landing" },
-        { "label": "Browse by Category", "href": "/products/category", "description": "Hierarchical product category tree" },
-        { "label": "Browse by Sector", "href": "/products/sector", "description": "Products filtered by industry sector" },
-        { "label": "Browse by Subsidiary", "href": "/products/subsidiary", "description": "Products mapped to supplying subsidiary" },
-        { "label": "GeM / IREPS Products", "href": "/products/gem-ireps", "description": "Government e-Marketplace and IREPS listed items" },
-        { "label": "Catalogue Download", "href": "/products/catalogue", "description": "PDF and digital catalogue downloads" },
-        { "label": "Submit RFQ", "href": "/products/rfq", "description": "Request for Quotation form" }
+        {
+          "label": "Industrial Supermarket",
+          "href": "/products",
+          "description": "3M+ product browse — default landing"
+        },
+        {
+          "label": "Browse by Category",
+          "href": "/products/category",
+          "description": "Hierarchical product category tree"
+        },
+        {
+          "label": "Browse by Sector",
+          "href": "/products/sector",
+          "description": "Products filtered by industry sector"
+        },
+        {
+          "label": "Browse by Subsidiary",
+          "href": "/products/subsidiary",
+          "description": "Products mapped to supplying subsidiary"
+        },
+        {
+          "label": "GeM / IREPS Products",
+          "href": "/products/gem-ireps",
+          "description": "Government e-Marketplace and IREPS listed items"
+        },
+        {
+          "label": "Catalogue Download",
+          "href": "/products/catalogue",
+          "description": "PDF and digital catalogue downloads"
+        },
+        {
+          "label": "Submit RFQ",
+          "href": "/products/rfq",
+          "description": "Request for Quotation form"
+        }
       ]
     },
     {
@@ -79,16 +154,56 @@
       "type": "dropdown",
       "href": "/international",
       "dropdown": [
-        { "label": "Import", "href": "/international/import", "description": "Import capabilities and sourcing" },
-        { "label": "Export", "href": "/international/export", "description": "Export capabilities, Indian-manufactured goods" },
-        { "label": "ICBMRO International", "href": "/international/icbmro", "description": "Cross-border maintenance, repair, and overhaul" },
-        { "label": "E-Commerce", "href": "/international/ecommerce", "description": "Global procurement platform" },
-        { "label": "Overseas Logistics", "href": "/international/logistics", "description": "Freight management, customs, EXIM documentation" },
-        { "label": "Contract Manufacturing", "href": "/international/contract-manufacturing", "description": "OEM production for international clients" },
-        { "label": "Joint Venture", "href": "/international/joint-venture", "description": "JV models and collaboration framework" },
-        { "label": "Collaboration", "href": "/international/collaboration", "description": "Technology licensing and co-development" },
-        { "label": "Outsourcing", "href": "/international/outsourcing", "description": "Business process and manufacturing outsourcing" },
-        { "label": "Target Markets", "href": "/international/markets", "description": "USA, UK, UAE, Germany, Japan, and 10+ more" }
+        {
+          "label": "Import",
+          "href": "/international/import",
+          "description": "Import capabilities and sourcing"
+        },
+        {
+          "label": "Export",
+          "href": "/international/export",
+          "description": "Export capabilities, Indian-manufactured goods"
+        },
+        {
+          "label": "ICBMRO International",
+          "href": "/international/icbmro",
+          "description": "Cross-border maintenance, repair, and overhaul"
+        },
+        {
+          "label": "E-Commerce",
+          "href": "/international/ecommerce",
+          "description": "Global procurement platform"
+        },
+        {
+          "label": "Overseas Logistics",
+          "href": "/international/logistics",
+          "description": "Freight management, customs, EXIM documentation"
+        },
+        {
+          "label": "Contract Manufacturing",
+          "href": "/international/contract-manufacturing",
+          "description": "OEM production for international clients"
+        },
+        {
+          "label": "Joint Venture",
+          "href": "/international/joint-venture",
+          "description": "JV models and collaboration framework"
+        },
+        {
+          "label": "Collaboration",
+          "href": "/international/collaboration",
+          "description": "Technology licensing and co-development"
+        },
+        {
+          "label": "Outsourcing",
+          "href": "/international/outsourcing",
+          "description": "Business process and manufacturing outsourcing"
+        },
+        {
+          "label": "Target Markets",
+          "href": "/international/markets",
+          "description": "USA, UK, UAE, Germany, Japan, and 10+ more"
+        }
       ]
     },
     {
@@ -97,18 +212,78 @@
       "type": "dropdown",
       "href": "/industries",
       "dropdown": [
-        { "label": "Railways", "href": "/industries/railways", "description": "Flagship railway sector", "categoryColor": "#1A3A6E" },
-        { "label": "Metro Rail", "href": "/industries/metro-rail", "description": "Urban transit sector", "categoryColor": "#1A3A6E" },
-        { "label": "Aerospace & Defence", "href": "/industries/aerospace-defence", "description": "Make in India defence sector", "categoryColor": "#3A4A2E" },
-        { "label": "Energy", "href": "/industries/energy", "description": "Power and renewable energy", "categoryColor": "#2E6B3E" },
-        { "label": "Healthcare", "href": "/industries/healthcare", "description": "Pharma and medical devices", "categoryColor": "#8B2252" },
-        { "label": "Agriculture", "href": "/industries/agriculture", "description": "FPO, agro-industrial inputs", "categoryColor": "#6B5A1A" },
-        { "label": "Construction", "href": "/industries/construction", "description": "EPC and civil infrastructure", "categoryColor": "#4A3020" },
-        { "label": "Manufacturing", "href": "/industries/manufacturing", "description": "OEM and MSME manufacturing", "categoryColor": "#2A3A7A" },
-        { "label": "Logistics", "href": "/industries/logistics", "description": "Multimodal and cold chain", "categoryColor": "#3A3A6A" },
-        { "label": "Infotech", "href": "/industries/infotech", "description": "IT, IoT, and automation", "categoryColor": "#2A3A7A" },
-        { "label": "Green Energy", "href": "/industries/green-energy", "description": "Solar, Bio-CNG, ESG", "categoryColor": "#2E6B3E" },
-        { "label": "Others", "href": "/industries/others", "description": "Emerging and unlisted verticals", "categoryColor": "#1A3A6E" }
+        {
+          "label": "Railways",
+          "href": "/industries/railways",
+          "description": "Flagship railway sector",
+          "categoryColor": "#1A3A6E"
+        },
+        {
+          "label": "Metro Rail",
+          "href": "/industries/metro-rail",
+          "description": "Urban transit sector",
+          "categoryColor": "#1A3A6E"
+        },
+        {
+          "label": "Aerospace & Defence",
+          "href": "/industries/aerospace-defence",
+          "description": "Make in India defence sector",
+          "categoryColor": "#3A4A2E"
+        },
+        {
+          "label": "Energy",
+          "href": "/industries/energy",
+          "description": "Power and renewable energy",
+          "categoryColor": "#2E6B3E"
+        },
+        {
+          "label": "Healthcare",
+          "href": "/industries/healthcare",
+          "description": "Pharma and medical devices",
+          "categoryColor": "#8B2252"
+        },
+        {
+          "label": "Agriculture",
+          "href": "/industries/agriculture",
+          "description": "FPO, agro-industrial inputs",
+          "categoryColor": "#6B5A1A"
+        },
+        {
+          "label": "Construction",
+          "href": "/industries/construction",
+          "description": "EPC and civil infrastructure",
+          "categoryColor": "#4A3020"
+        },
+        {
+          "label": "Manufacturing",
+          "href": "/industries/manufacturing",
+          "description": "OEM and MSME manufacturing",
+          "categoryColor": "#2A3A7A"
+        },
+        {
+          "label": "Logistics",
+          "href": "/industries/logistics",
+          "description": "Multimodal and cold chain",
+          "categoryColor": "#3A3A6A"
+        },
+        {
+          "label": "Infotech",
+          "href": "/industries/infotech",
+          "description": "IT, IoT, and automation",
+          "categoryColor": "#2A3A7A"
+        },
+        {
+          "label": "Green Energy",
+          "href": "/industries/green-energy",
+          "description": "Solar, Bio-CNG, ESG",
+          "categoryColor": "#2E6B3E"
+        },
+        {
+          "label": "Others",
+          "href": "/industries/others",
+          "description": "Emerging and unlisted verticals",
+          "categoryColor": "#1A3A6E"
+        }
       ]
     },
     {
@@ -117,11 +292,31 @@
       "type": "dropdown",
       "href": "/finance",
       "dropdown": [
-        { "label": "Trade Finance", "href": "/finance/trade-finance", "description": "Trade finance advisory" },
-        { "label": "Project Finance", "href": "/finance/project-finance", "description": "Infrastructure project financial structuring" },
-        { "label": "Working Capital", "href": "/finance/working-capital", "description": "Supply chain working capital solutions" },
-        { "label": "Insurance", "href": "/finance/insurance", "description": "Industrial operations insurance" },
-        { "label": "Risk Advisory", "href": "/finance/risk-advisory", "description": "Risk management consulting" }
+        {
+          "label": "Trade Finance",
+          "href": "/finance/trade-finance",
+          "description": "Trade finance advisory"
+        },
+        {
+          "label": "Project Finance",
+          "href": "/finance/project-finance",
+          "description": "Infrastructure project financial structuring"
+        },
+        {
+          "label": "Working Capital",
+          "href": "/finance/working-capital",
+          "description": "Supply chain working capital solutions"
+        },
+        {
+          "label": "Insurance",
+          "href": "/finance/insurance",
+          "description": "Industrial operations insurance"
+        },
+        {
+          "label": "Risk Advisory",
+          "href": "/finance/risk-advisory",
+          "description": "Risk management consulting"
+        }
       ]
     },
     {
@@ -130,13 +325,41 @@
       "type": "dropdown",
       "href": "/careers",
       "dropdown": [
-        { "label": "Current Openings", "href": "/careers/openings", "description": "Live job listings with filters" },
-        { "label": "Life at Jigisha", "href": "/careers/life-at-jigisha", "description": "Culture, team stories, work environment" },
-        { "label": "Career Streams", "href": "/careers/streams", "description": "12 domain career tracks" },
-        { "label": "Jigisha Academy", "href": "/careers/academy", "description": "LMS, training, simulator-based development" },
-        { "label": "Apply Now", "href": "/careers/apply", "description": "Application form" },
-        { "label": "Internships", "href": "/careers/internships", "description": "GET, MBA intern, summer intern listings" },
-        { "label": "International Opportunities", "href": "/careers/international", "description": "Roles in 15 target countries" }
+        {
+          "label": "Current Openings",
+          "href": "/careers/openings",
+          "description": "Live job listings with filters"
+        },
+        {
+          "label": "Life at Jigisha",
+          "href": "/careers/life-at-jigisha",
+          "description": "Culture, team stories, work environment"
+        },
+        {
+          "label": "Career Streams",
+          "href": "/careers/streams",
+          "description": "12 domain career tracks"
+        },
+        {
+          "label": "Jigisha Academy",
+          "href": "/careers/academy",
+          "description": "LMS, training, simulator-based development"
+        },
+        {
+          "label": "Apply Now",
+          "href": "/careers/apply",
+          "description": "Application form"
+        },
+        {
+          "label": "Internships",
+          "href": "/careers/internships",
+          "description": "GET, MBA intern, summer intern listings"
+        },
+        {
+          "label": "International Opportunities",
+          "href": "/careers/international",
+          "description": "Roles in 15 target countries"
+        }
       ]
     },
     {
@@ -145,14 +368,46 @@
       "type": "dropdown",
       "href": "/media",
       "dropdown": [
-        { "label": "News (In-News)", "href": "/media/news", "description": "Live feed from innews.org / innews.world" },
-        { "label": "Press Releases", "href": "/media/press-releases", "description": "Official group announcements" },
-        { "label": "Events", "href": "/media/events", "description": "Industry events and exhibitions" },
-        { "label": "Portfolio", "href": "/media/portfolio", "description": "Project and delivery showcases" },
-        { "label": "Magazine", "href": "/media/magazine", "description": "Industrial trade publication" },
-        { "label": "Catalogue", "href": "/media/catalogue", "description": "Group product and services catalogue" },
-        { "label": "Video Library", "href": "/media/videos", "description": "Corporate and product videos" },
-        { "label": "Blog", "href": "/media/blog", "description": "Industry insights and thought leadership" }
+        {
+          "label": "News (In-News)",
+          "href": "/media/news",
+          "description": "Live feed from innews.org / innews.world"
+        },
+        {
+          "label": "Press Releases",
+          "href": "/media/press-releases",
+          "description": "Official group announcements"
+        },
+        {
+          "label": "Events",
+          "href": "/media/events",
+          "description": "Industry events and exhibitions"
+        },
+        {
+          "label": "Portfolio",
+          "href": "/media/portfolio",
+          "description": "Project and delivery showcases"
+        },
+        {
+          "label": "Magazine",
+          "href": "/media/magazine",
+          "description": "Industrial trade publication"
+        },
+        {
+          "label": "Catalogue",
+          "href": "/media/catalogue",
+          "description": "Group product and services catalogue"
+        },
+        {
+          "label": "Video Library",
+          "href": "/media/videos",
+          "description": "Corporate and product videos"
+        },
+        {
+          "label": "Blog",
+          "href": "/media/blog",
+          "description": "Industry insights and thought leadership"
+        }
       ]
     },
     {
@@ -169,12 +424,36 @@
       "type": "dropdown",
       "href": "/contact",
       "dropdown": [
-        { "label": "Group HQ — Bhopal", "href": "/contact/bhopal-hq", "description": "F 904, Rachna Tower contact details" },
-        { "label": "Registered Office — Ahmedabad", "href": "/contact/ahmedabad", "description": "I Square Corporate Park contact details" },
-        { "label": "Works / Plant — Bhanpur", "href": "/contact/bhanpur-works", "description": "Plot 2 & 3, Radhe Dham plant contact" },
-        { "label": "Regional Offices", "href": "/contact/regional", "description": "5 hub network: West, Central, North, South, East" },
-        { "label": "WhatsApp Us", "href": "/contact/whatsapp", "description": "WhatsApp direct link" },
-        { "label": "Call Now", "href": "/contact/call", "description": "Click-to-call interface" }
+        {
+          "label": "Group HQ — Bhopal",
+          "href": "/contact/bhopal-hq",
+          "description": "F 904, Rachna Tower contact details"
+        },
+        {
+          "label": "Registered Office — Ahmedabad",
+          "href": "/contact/ahmedabad",
+          "description": "I Square Corporate Park contact details"
+        },
+        {
+          "label": "Works / Plant — Bhanpur",
+          "href": "/contact/bhanpur-works",
+          "description": "Plot 2 & 3, Radhe Dham plant contact"
+        },
+        {
+          "label": "Regional Offices",
+          "href": "/contact/regional",
+          "description": "5 hub network: West, Central, North, South, East"
+        },
+        {
+          "label": "WhatsApp Us",
+          "href": "/contact/whatsapp",
+          "description": "WhatsApp direct link"
+        },
+        {
+          "label": "Call Now",
+          "href": "/contact/call",
+          "description": "Click-to-call interface"
+        }
       ]
     },
     {
@@ -183,8 +462,18 @@
       "type": "split",
       "href": "/login",
       "dropdown": [
-        { "label": "Vendor Login", "href": "https://www.jigisha.store", "description": "Login to vendor portal", "target": "_blank" },
-        { "label": "Buyer Login", "href": "https://www.jigisha.online", "description": "Login to buyer account", "target": "_blank" }
+        {
+          "label": "Vendor Login",
+          "href": "https://www.jigisha.store",
+          "description": "Login to vendor portal",
+          "target": "_blank"
+        },
+        {
+          "label": "Buyer Login",
+          "href": "https://www.jigisha.online",
+          "description": "Login to buyer account",
+          "target": "_blank"
+        }
       ]
     }
   ]
